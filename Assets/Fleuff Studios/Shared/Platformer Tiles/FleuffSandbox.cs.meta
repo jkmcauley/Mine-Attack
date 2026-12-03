@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: f1e0ff57000000000000000000005b01
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 428244
+  packageName: Platformer Tileset 16x16 Pixel Art - Smart Auto Tiles (Mining, Caves,
+    Farming)
+  packageVersion: 1.0
+  assetPath: Assets/Fleuff Studios/Shared/Platformer Tiles/FleuffSandbox.cs
+  uploadId: 1046790

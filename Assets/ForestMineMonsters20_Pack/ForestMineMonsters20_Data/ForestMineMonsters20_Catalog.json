@@ -1,0 +1,2504 @@
+{
+  "items": [
+    {
+      "id": "ForestMineMonsters20_GoblinMiner",
+      "short": "GoblinMiner",
+      "name_en": "Goblin Miner",
+      "name_ko": "고블린 광부",
+      "zone": 0,
+      "size": 1.422,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_GoblinMiner_Idle_00.png",
+            "ForestMineMonsters20_GoblinMiner_Idle_01.png",
+            "ForestMineMonsters20_GoblinMiner_Idle_02.png",
+            "ForestMineMonsters20_GoblinMiner_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_GoblinMiner_Move_00.png",
+            "ForestMineMonsters20_GoblinMiner_Move_01.png",
+            "ForestMineMonsters20_GoblinMiner_Move_02.png",
+            "ForestMineMonsters20_GoblinMiner_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_GoblinMiner_Attack_00.png",
+            "ForestMineMonsters20_GoblinMiner_Attack_01.png",
+            "ForestMineMonsters20_GoblinMiner_Attack_02.png",
+            "ForestMineMonsters20_GoblinMiner_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_GoblinMiner_Hurt_00.png",
+            "ForestMineMonsters20_GoblinMiner_Hurt_01.png",
+            "ForestMineMonsters20_GoblinMiner_Hurt_02.png",
+            "ForestMineMonsters20_GoblinMiner_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_GoblinMiner_Death_00.png",
+            "ForestMineMonsters20_GoblinMiner_Death_01.png",
+            "ForestMineMonsters20_GoblinMiner_Death_02.png",
+            "ForestMineMonsters20_GoblinMiner_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_GoblinMiner_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_SkeletonMiner",
+      "short": "SkeletonMiner",
+      "name_en": "Skeleton Miner",
+      "name_ko": "해골 광부",
+      "zone": 0,
+      "size": 1.796,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_SkeletonMiner_Idle_00.png",
+            "ForestMineMonsters20_SkeletonMiner_Idle_01.png",
+            "ForestMineMonsters20_SkeletonMiner_Idle_02.png",
+            "ForestMineMonsters20_SkeletonMiner_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_SkeletonMiner_Move_00.png",
+            "ForestMineMonsters20_SkeletonMiner_Move_01.png",
+            "ForestMineMonsters20_SkeletonMiner_Move_02.png",
+            "ForestMineMonsters20_SkeletonMiner_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_SkeletonMiner_Attack_00.png",
+            "ForestMineMonsters20_SkeletonMiner_Attack_01.png",
+            "ForestMineMonsters20_SkeletonMiner_Attack_02.png",
+            "ForestMineMonsters20_SkeletonMiner_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_SkeletonMiner_Hurt_00.png",
+            "ForestMineMonsters20_SkeletonMiner_Hurt_01.png",
+            "ForestMineMonsters20_SkeletonMiner_Hurt_02.png",
+            "ForestMineMonsters20_SkeletonMiner_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_SkeletonMiner_Death_00.png",
+            "ForestMineMonsters20_SkeletonMiner_Death_01.png",
+            "ForestMineMonsters20_SkeletonMiner_Death_02.png",
+            "ForestMineMonsters20_SkeletonMiner_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SkeletonMiner_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_OreSlime",
+      "short": "OreSlime",
+      "name_en": "Ore Slime",
+      "name_ko": "광석 슬라임",
+      "zone": 0,
+      "size": 2.166,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_OreSlime_Idle_00.png",
+            "ForestMineMonsters20_OreSlime_Idle_01.png",
+            "ForestMineMonsters20_OreSlime_Idle_02.png",
+            "ForestMineMonsters20_OreSlime_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_OreSlime_Move_00.png",
+            "ForestMineMonsters20_OreSlime_Move_01.png",
+            "ForestMineMonsters20_OreSlime_Move_02.png",
+            "ForestMineMonsters20_OreSlime_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_OreSlime_Attack_00.png",
+            "ForestMineMonsters20_OreSlime_Attack_01.png",
+            "ForestMineMonsters20_OreSlime_Attack_02.png",
+            "ForestMineMonsters20_OreSlime_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_OreSlime_Hurt_00.png",
+            "ForestMineMonsters20_OreSlime_Hurt_01.png",
+            "ForestMineMonsters20_OreSlime_Hurt_02.png",
+            "ForestMineMonsters20_OreSlime_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_OreSlime_Death_00.png",
+            "ForestMineMonsters20_OreSlime_Death_01.png",
+            "ForestMineMonsters20_OreSlime_Death_02.png",
+            "ForestMineMonsters20_OreSlime_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreSlime_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_SporeMushroom",
+      "short": "SporeMushroom",
+      "name_en": "Spore Mushroom",
+      "name_ko": "포자 버섯",
+      "zone": 1,
+      "size": 1.552,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_SporeMushroom_Idle_00.png",
+            "ForestMineMonsters20_SporeMushroom_Idle_01.png",
+            "ForestMineMonsters20_SporeMushroom_Idle_02.png",
+            "ForestMineMonsters20_SporeMushroom_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_SporeMushroom_Move_00.png",
+            "ForestMineMonsters20_SporeMushroom_Move_01.png",
+            "ForestMineMonsters20_SporeMushroom_Move_02.png",
+            "ForestMineMonsters20_SporeMushroom_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_SporeMushroom_Attack_00.png",
+            "ForestMineMonsters20_SporeMushroom_Attack_01.png",
+            "ForestMineMonsters20_SporeMushroom_Attack_02.png",
+            "ForestMineMonsters20_SporeMushroom_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_SporeMushroom_Hurt_00.png",
+            "ForestMineMonsters20_SporeMushroom_Hurt_01.png",
+            "ForestMineMonsters20_SporeMushroom_Hurt_02.png",
+            "ForestMineMonsters20_SporeMushroom_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_SporeMushroom_Death_00.png",
+            "ForestMineMonsters20_SporeMushroom_Death_01.png",
+            "ForestMineMonsters20_SporeMushroom_Death_02.png",
+            "ForestMineMonsters20_SporeMushroom_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_SporeMushroom_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_CaveBat",
+      "short": "CaveBat",
+      "name_en": "Cave Bat",
+      "name_ko": "동굴 박쥐",
+      "zone": 0,
+      "size": 1.696,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_CaveBat_Idle_00.png",
+            "ForestMineMonsters20_CaveBat_Idle_01.png",
+            "ForestMineMonsters20_CaveBat_Idle_02.png",
+            "ForestMineMonsters20_CaveBat_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_CaveBat_Move_00.png",
+            "ForestMineMonsters20_CaveBat_Move_01.png",
+            "ForestMineMonsters20_CaveBat_Move_02.png",
+            "ForestMineMonsters20_CaveBat_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_CaveBat_Attack_00.png",
+            "ForestMineMonsters20_CaveBat_Attack_01.png",
+            "ForestMineMonsters20_CaveBat_Attack_02.png",
+            "ForestMineMonsters20_CaveBat_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_CaveBat_Hurt_00.png",
+            "ForestMineMonsters20_CaveBat_Hurt_01.png",
+            "ForestMineMonsters20_CaveBat_Hurt_02.png",
+            "ForestMineMonsters20_CaveBat_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_CaveBat_Death_00.png",
+            "ForestMineMonsters20_CaveBat_Death_01.png",
+            "ForestMineMonsters20_CaveBat_Death_02.png",
+            "ForestMineMonsters20_CaveBat_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CaveBat_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_CrystalSpider",
+      "short": "CrystalSpider",
+      "name_en": "Crystal Spider",
+      "name_ko": "수정 거미",
+      "zone": 2,
+      "size": 1.805,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_CrystalSpider_Idle_00.png",
+            "ForestMineMonsters20_CrystalSpider_Idle_01.png",
+            "ForestMineMonsters20_CrystalSpider_Idle_02.png",
+            "ForestMineMonsters20_CrystalSpider_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_CrystalSpider_Move_00.png",
+            "ForestMineMonsters20_CrystalSpider_Move_01.png",
+            "ForestMineMonsters20_CrystalSpider_Move_02.png",
+            "ForestMineMonsters20_CrystalSpider_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_CrystalSpider_Attack_00.png",
+            "ForestMineMonsters20_CrystalSpider_Attack_01.png",
+            "ForestMineMonsters20_CrystalSpider_Attack_02.png",
+            "ForestMineMonsters20_CrystalSpider_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_CrystalSpider_Hurt_00.png",
+            "ForestMineMonsters20_CrystalSpider_Hurt_01.png",
+            "ForestMineMonsters20_CrystalSpider_Hurt_02.png",
+            "ForestMineMonsters20_CrystalSpider_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_CrystalSpider_Death_00.png",
+            "ForestMineMonsters20_CrystalSpider_Death_01.png",
+            "ForestMineMonsters20_CrystalSpider_Death_02.png",
+            "ForestMineMonsters20_CrystalSpider_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalSpider_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_ArmoredBeetle",
+      "short": "ArmoredBeetle",
+      "name_en": "Armored Beetle",
+      "name_ko": "철갑 딱정벌레",
+      "zone": 0,
+      "size": 1.829,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_ArmoredBeetle_Idle_00.png",
+            "ForestMineMonsters20_ArmoredBeetle_Idle_01.png",
+            "ForestMineMonsters20_ArmoredBeetle_Idle_02.png",
+            "ForestMineMonsters20_ArmoredBeetle_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_ArmoredBeetle_Move_00.png",
+            "ForestMineMonsters20_ArmoredBeetle_Move_01.png",
+            "ForestMineMonsters20_ArmoredBeetle_Move_02.png",
+            "ForestMineMonsters20_ArmoredBeetle_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_ArmoredBeetle_Attack_00.png",
+            "ForestMineMonsters20_ArmoredBeetle_Attack_01.png",
+            "ForestMineMonsters20_ArmoredBeetle_Attack_02.png",
+            "ForestMineMonsters20_ArmoredBeetle_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_ArmoredBeetle_Hurt_00.png",
+            "ForestMineMonsters20_ArmoredBeetle_Hurt_01.png",
+            "ForestMineMonsters20_ArmoredBeetle_Hurt_02.png",
+            "ForestMineMonsters20_ArmoredBeetle_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_ArmoredBeetle_Death_00.png",
+            "ForestMineMonsters20_ArmoredBeetle_Death_01.png",
+            "ForestMineMonsters20_ArmoredBeetle_Death_02.png",
+            "ForestMineMonsters20_ArmoredBeetle_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ArmoredBeetle_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_ThornWolf",
+      "short": "ThornWolf",
+      "name_en": "Thorn Wolf",
+      "name_ko": "가시 늑대",
+      "zone": 1,
+      "size": 1.514,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_ThornWolf_Idle_00.png",
+            "ForestMineMonsters20_ThornWolf_Idle_01.png",
+            "ForestMineMonsters20_ThornWolf_Idle_02.png",
+            "ForestMineMonsters20_ThornWolf_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_ThornWolf_Move_00.png",
+            "ForestMineMonsters20_ThornWolf_Move_01.png",
+            "ForestMineMonsters20_ThornWolf_Move_02.png",
+            "ForestMineMonsters20_ThornWolf_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_ThornWolf_Attack_00.png",
+            "ForestMineMonsters20_ThornWolf_Attack_01.png",
+            "ForestMineMonsters20_ThornWolf_Attack_02.png",
+            "ForestMineMonsters20_ThornWolf_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_ThornWolf_Hurt_00.png",
+            "ForestMineMonsters20_ThornWolf_Hurt_01.png",
+            "ForestMineMonsters20_ThornWolf_Hurt_02.png",
+            "ForestMineMonsters20_ThornWolf_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_ThornWolf_Death_00.png",
+            "ForestMineMonsters20_ThornWolf_Death_01.png",
+            "ForestMineMonsters20_ThornWolf_Death_02.png",
+            "ForestMineMonsters20_ThornWolf_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ThornWolf_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_TuskBoar",
+      "short": "TuskBoar",
+      "name_en": "Tusk Boar",
+      "name_ko": "독니 멧돼지",
+      "zone": 1,
+      "size": 1.637,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_TuskBoar_Idle_00.png",
+            "ForestMineMonsters20_TuskBoar_Idle_01.png",
+            "ForestMineMonsters20_TuskBoar_Idle_02.png",
+            "ForestMineMonsters20_TuskBoar_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_TuskBoar_Move_00.png",
+            "ForestMineMonsters20_TuskBoar_Move_01.png",
+            "ForestMineMonsters20_TuskBoar_Move_02.png",
+            "ForestMineMonsters20_TuskBoar_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_TuskBoar_Attack_00.png",
+            "ForestMineMonsters20_TuskBoar_Attack_01.png",
+            "ForestMineMonsters20_TuskBoar_Attack_02.png",
+            "ForestMineMonsters20_TuskBoar_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_TuskBoar_Hurt_00.png",
+            "ForestMineMonsters20_TuskBoar_Hurt_01.png",
+            "ForestMineMonsters20_TuskBoar_Hurt_02.png",
+            "ForestMineMonsters20_TuskBoar_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_TuskBoar_Death_00.png",
+            "ForestMineMonsters20_TuskBoar_Death_01.png",
+            "ForestMineMonsters20_TuskBoar_Death_02.png",
+            "ForestMineMonsters20_TuskBoar_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_TuskBoar_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_RootCrawler",
+      "short": "RootCrawler",
+      "name_en": "Root Crawler",
+      "name_ko": "뿌리 괴물",
+      "zone": 1,
+      "size": 1.932,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_RootCrawler_Idle_00.png",
+            "ForestMineMonsters20_RootCrawler_Idle_01.png",
+            "ForestMineMonsters20_RootCrawler_Idle_02.png",
+            "ForestMineMonsters20_RootCrawler_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_RootCrawler_Move_00.png",
+            "ForestMineMonsters20_RootCrawler_Move_01.png",
+            "ForestMineMonsters20_RootCrawler_Move_02.png",
+            "ForestMineMonsters20_RootCrawler_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_RootCrawler_Attack_00.png",
+            "ForestMineMonsters20_RootCrawler_Attack_01.png",
+            "ForestMineMonsters20_RootCrawler_Attack_02.png",
+            "ForestMineMonsters20_RootCrawler_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_RootCrawler_Hurt_00.png",
+            "ForestMineMonsters20_RootCrawler_Hurt_01.png",
+            "ForestMineMonsters20_RootCrawler_Hurt_02.png",
+            "ForestMineMonsters20_RootCrawler_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_RootCrawler_Death_00.png",
+            "ForestMineMonsters20_RootCrawler_Death_01.png",
+            "ForestMineMonsters20_RootCrawler_Death_02.png",
+            "ForestMineMonsters20_RootCrawler_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootCrawler_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_CartMimic",
+      "short": "CartMimic",
+      "name_en": "Cart Mimic",
+      "name_ko": "광차 미믹",
+      "zone": 0,
+      "size": 2.308,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_CartMimic_Idle_00.png",
+            "ForestMineMonsters20_CartMimic_Idle_01.png",
+            "ForestMineMonsters20_CartMimic_Idle_02.png",
+            "ForestMineMonsters20_CartMimic_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_CartMimic_Move_00.png",
+            "ForestMineMonsters20_CartMimic_Move_01.png",
+            "ForestMineMonsters20_CartMimic_Move_02.png",
+            "ForestMineMonsters20_CartMimic_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_CartMimic_Attack_00.png",
+            "ForestMineMonsters20_CartMimic_Attack_01.png",
+            "ForestMineMonsters20_CartMimic_Attack_02.png",
+            "ForestMineMonsters20_CartMimic_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_CartMimic_Hurt_00.png",
+            "ForestMineMonsters20_CartMimic_Hurt_01.png",
+            "ForestMineMonsters20_CartMimic_Hurt_02.png",
+            "ForestMineMonsters20_CartMimic_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_CartMimic_Death_00.png",
+            "ForestMineMonsters20_CartMimic_Death_01.png",
+            "ForestMineMonsters20_CartMimic_Death_02.png",
+            "ForestMineMonsters20_CartMimic_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CartMimic_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_OreCrab",
+      "short": "OreCrab",
+      "name_en": "Ore Crab",
+      "name_ko": "광석 게",
+      "zone": 2,
+      "size": 1.76,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_OreCrab_Idle_00.png",
+            "ForestMineMonsters20_OreCrab_Idle_01.png",
+            "ForestMineMonsters20_OreCrab_Idle_02.png",
+            "ForestMineMonsters20_OreCrab_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_OreCrab_Move_00.png",
+            "ForestMineMonsters20_OreCrab_Move_01.png",
+            "ForestMineMonsters20_OreCrab_Move_02.png",
+            "ForestMineMonsters20_OreCrab_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_OreCrab_Attack_00.png",
+            "ForestMineMonsters20_OreCrab_Attack_01.png",
+            "ForestMineMonsters20_OreCrab_Attack_02.png",
+            "ForestMineMonsters20_OreCrab_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_OreCrab_Hurt_00.png",
+            "ForestMineMonsters20_OreCrab_Hurt_01.png",
+            "ForestMineMonsters20_OreCrab_Hurt_02.png",
+            "ForestMineMonsters20_OreCrab_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_OreCrab_Death_00.png",
+            "ForestMineMonsters20_OreCrab_Death_01.png",
+            "ForestMineMonsters20_OreCrab_Death_02.png",
+            "ForestMineMonsters20_OreCrab_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_OreCrab_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_LanternWraith",
+      "short": "LanternWraith",
+      "name_en": "Lantern Wraith",
+      "name_ko": "등불 망령",
+      "zone": 0,
+      "size": 1.463,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_LanternWraith_Idle_00.png",
+            "ForestMineMonsters20_LanternWraith_Idle_01.png",
+            "ForestMineMonsters20_LanternWraith_Idle_02.png",
+            "ForestMineMonsters20_LanternWraith_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_LanternWraith_Move_00.png",
+            "ForestMineMonsters20_LanternWraith_Move_01.png",
+            "ForestMineMonsters20_LanternWraith_Move_02.png",
+            "ForestMineMonsters20_LanternWraith_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_LanternWraith_Attack_00.png",
+            "ForestMineMonsters20_LanternWraith_Attack_01.png",
+            "ForestMineMonsters20_LanternWraith_Attack_02.png",
+            "ForestMineMonsters20_LanternWraith_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_LanternWraith_Hurt_00.png",
+            "ForestMineMonsters20_LanternWraith_Hurt_01.png",
+            "ForestMineMonsters20_LanternWraith_Hurt_02.png",
+            "ForestMineMonsters20_LanternWraith_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_LanternWraith_Death_00.png",
+            "ForestMineMonsters20_LanternWraith_Death_01.png",
+            "ForestMineMonsters20_LanternWraith_Death_02.png",
+            "ForestMineMonsters20_LanternWraith_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_LanternWraith_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_RockImp",
+      "short": "RockImp",
+      "name_en": "Rock Imp",
+      "name_ko": "바위 임프",
+      "zone": 2,
+      "size": 1.506,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_RockImp_Idle_00.png",
+            "ForestMineMonsters20_RockImp_Idle_01.png",
+            "ForestMineMonsters20_RockImp_Idle_02.png",
+            "ForestMineMonsters20_RockImp_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_RockImp_Move_00.png",
+            "ForestMineMonsters20_RockImp_Move_01.png",
+            "ForestMineMonsters20_RockImp_Move_02.png",
+            "ForestMineMonsters20_RockImp_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_RockImp_Attack_00.png",
+            "ForestMineMonsters20_RockImp_Attack_01.png",
+            "ForestMineMonsters20_RockImp_Attack_02.png",
+            "ForestMineMonsters20_RockImp_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_RockImp_Hurt_00.png",
+            "ForestMineMonsters20_RockImp_Hurt_01.png",
+            "ForestMineMonsters20_RockImp_Hurt_02.png",
+            "ForestMineMonsters20_RockImp_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_RockImp_Death_00.png",
+            "ForestMineMonsters20_RockImp_Death_01.png",
+            "ForestMineMonsters20_RockImp_Death_02.png",
+            "ForestMineMonsters20_RockImp_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RockImp_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_PoisonMoth",
+      "short": "PoisonMoth",
+      "name_en": "Poison Moth",
+      "name_ko": "독나방",
+      "zone": 1,
+      "size": 2.166,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_PoisonMoth_Idle_00.png",
+            "ForestMineMonsters20_PoisonMoth_Idle_01.png",
+            "ForestMineMonsters20_PoisonMoth_Idle_02.png",
+            "ForestMineMonsters20_PoisonMoth_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_PoisonMoth_Move_00.png",
+            "ForestMineMonsters20_PoisonMoth_Move_01.png",
+            "ForestMineMonsters20_PoisonMoth_Move_02.png",
+            "ForestMineMonsters20_PoisonMoth_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_PoisonMoth_Attack_00.png",
+            "ForestMineMonsters20_PoisonMoth_Attack_01.png",
+            "ForestMineMonsters20_PoisonMoth_Attack_02.png",
+            "ForestMineMonsters20_PoisonMoth_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_PoisonMoth_Hurt_00.png",
+            "ForestMineMonsters20_PoisonMoth_Hurt_01.png",
+            "ForestMineMonsters20_PoisonMoth_Hurt_02.png",
+            "ForestMineMonsters20_PoisonMoth_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_PoisonMoth_Death_00.png",
+            "ForestMineMonsters20_PoisonMoth_Death_01.png",
+            "ForestMineMonsters20_PoisonMoth_Death_02.png",
+            "ForestMineMonsters20_PoisonMoth_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_PoisonMoth_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_BurrowWorm",
+      "short": "BurrowWorm",
+      "name_en": "Burrow Worm",
+      "name_ko": "굴착 벌레",
+      "zone": 0,
+      "size": 1.564,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_BurrowWorm_Idle_00.png",
+            "ForestMineMonsters20_BurrowWorm_Idle_01.png",
+            "ForestMineMonsters20_BurrowWorm_Idle_02.png",
+            "ForestMineMonsters20_BurrowWorm_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_BurrowWorm_Move_00.png",
+            "ForestMineMonsters20_BurrowWorm_Move_01.png",
+            "ForestMineMonsters20_BurrowWorm_Move_02.png",
+            "ForestMineMonsters20_BurrowWorm_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_BurrowWorm_Attack_00.png",
+            "ForestMineMonsters20_BurrowWorm_Attack_01.png",
+            "ForestMineMonsters20_BurrowWorm_Attack_02.png",
+            "ForestMineMonsters20_BurrowWorm_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_BurrowWorm_Hurt_00.png",
+            "ForestMineMonsters20_BurrowWorm_Hurt_01.png",
+            "ForestMineMonsters20_BurrowWorm_Hurt_02.png",
+            "ForestMineMonsters20_BurrowWorm_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_BurrowWorm_Death_00.png",
+            "ForestMineMonsters20_BurrowWorm_Death_01.png",
+            "ForestMineMonsters20_BurrowWorm_Death_02.png",
+            "ForestMineMonsters20_BurrowWorm_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_BurrowWorm_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_MossGolem",
+      "short": "MossGolem",
+      "name_en": "Moss Golem",
+      "name_ko": "이끼 골렘",
+      "zone": 1,
+      "size": 1.6,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_MossGolem_Idle_00.png",
+            "ForestMineMonsters20_MossGolem_Idle_01.png",
+            "ForestMineMonsters20_MossGolem_Idle_02.png",
+            "ForestMineMonsters20_MossGolem_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_MossGolem_Move_00.png",
+            "ForestMineMonsters20_MossGolem_Move_01.png",
+            "ForestMineMonsters20_MossGolem_Move_02.png",
+            "ForestMineMonsters20_MossGolem_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_MossGolem_Attack_00.png",
+            "ForestMineMonsters20_MossGolem_Attack_01.png",
+            "ForestMineMonsters20_MossGolem_Attack_02.png",
+            "ForestMineMonsters20_MossGolem_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_MossGolem_Hurt_00.png",
+            "ForestMineMonsters20_MossGolem_Hurt_01.png",
+            "ForestMineMonsters20_MossGolem_Hurt_02.png",
+            "ForestMineMonsters20_MossGolem_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_MossGolem_Death_00.png",
+            "ForestMineMonsters20_MossGolem_Death_01.png",
+            "ForestMineMonsters20_MossGolem_Death_02.png",
+            "ForestMineMonsters20_MossGolem_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_MossGolem_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_RootGuardian",
+      "short": "RootGuardian",
+      "name_en": "Root Guardian",
+      "name_ko": "고목 수호자",
+      "zone": 1,
+      "size": 2.363,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_RootGuardian_Idle_00.png",
+            "ForestMineMonsters20_RootGuardian_Idle_01.png",
+            "ForestMineMonsters20_RootGuardian_Idle_02.png",
+            "ForestMineMonsters20_RootGuardian_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_RootGuardian_Move_00.png",
+            "ForestMineMonsters20_RootGuardian_Move_01.png",
+            "ForestMineMonsters20_RootGuardian_Move_02.png",
+            "ForestMineMonsters20_RootGuardian_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_RootGuardian_Attack_00.png",
+            "ForestMineMonsters20_RootGuardian_Attack_01.png",
+            "ForestMineMonsters20_RootGuardian_Attack_02.png",
+            "ForestMineMonsters20_RootGuardian_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_RootGuardian_Hurt_00.png",
+            "ForestMineMonsters20_RootGuardian_Hurt_01.png",
+            "ForestMineMonsters20_RootGuardian_Hurt_02.png",
+            "ForestMineMonsters20_RootGuardian_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_RootGuardian_Death_00.png",
+            "ForestMineMonsters20_RootGuardian_Death_01.png",
+            "ForestMineMonsters20_RootGuardian_Death_02.png",
+            "ForestMineMonsters20_RootGuardian_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_RootGuardian_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_CrystalGolem",
+      "short": "CrystalGolem",
+      "name_en": "Crystal Golem",
+      "name_ko": "수정 골렘",
+      "zone": 2,
+      "size": 2.327,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_CrystalGolem_Idle_00.png",
+            "ForestMineMonsters20_CrystalGolem_Idle_01.png",
+            "ForestMineMonsters20_CrystalGolem_Idle_02.png",
+            "ForestMineMonsters20_CrystalGolem_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_CrystalGolem_Move_00.png",
+            "ForestMineMonsters20_CrystalGolem_Move_01.png",
+            "ForestMineMonsters20_CrystalGolem_Move_02.png",
+            "ForestMineMonsters20_CrystalGolem_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_CrystalGolem_Attack_00.png",
+            "ForestMineMonsters20_CrystalGolem_Attack_01.png",
+            "ForestMineMonsters20_CrystalGolem_Attack_02.png",
+            "ForestMineMonsters20_CrystalGolem_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_CrystalGolem_Hurt_00.png",
+            "ForestMineMonsters20_CrystalGolem_Hurt_01.png",
+            "ForestMineMonsters20_CrystalGolem_Hurt_02.png",
+            "ForestMineMonsters20_CrystalGolem_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_CrystalGolem_Death_00.png",
+            "ForestMineMonsters20_CrystalGolem_Death_01.png",
+            "ForestMineMonsters20_CrystalGolem_Death_02.png",
+            "ForestMineMonsters20_CrystalGolem_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_CrystalGolem_Death_03.png"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ForestMineMonsters20_ForgeAutomaton",
+      "short": "ForgeAutomaton",
+      "name_en": "Forge Automaton",
+      "name_ko": "용광로 파수꾼",
+      "zone": 2,
+      "size": 2.603,
+      "clips": [
+        {
+          "name": "Idle",
+          "frames": [
+            "ForestMineMonsters20_ForgeAutomaton_Idle_00.png",
+            "ForestMineMonsters20_ForgeAutomaton_Idle_01.png",
+            "ForestMineMonsters20_ForgeAutomaton_Idle_02.png",
+            "ForestMineMonsters20_ForgeAutomaton_Idle_03.png"
+          ],
+          "durations": [
+            0.22,
+            0.18,
+            0.22,
+            0.18
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Idle_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Idle_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Idle_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Idle_03.png"
+          ]
+        },
+        {
+          "name": "Move",
+          "frames": [
+            "ForestMineMonsters20_ForgeAutomaton_Move_00.png",
+            "ForestMineMonsters20_ForgeAutomaton_Move_01.png",
+            "ForestMineMonsters20_ForgeAutomaton_Move_02.png",
+            "ForestMineMonsters20_ForgeAutomaton_Move_03.png"
+          ],
+          "durations": [
+            0.16,
+            0.12,
+            0.16,
+            0.12
+          ],
+          "loop": true,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Move_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Move_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Move_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Move_03.png"
+          ]
+        },
+        {
+          "name": "Attack",
+          "frames": [
+            "ForestMineMonsters20_ForgeAutomaton_Attack_00.png",
+            "ForestMineMonsters20_ForgeAutomaton_Attack_01.png",
+            "ForestMineMonsters20_ForgeAutomaton_Attack_02.png",
+            "ForestMineMonsters20_ForgeAutomaton_Attack_03.png"
+          ],
+          "durations": [
+            0.18,
+            0.16,
+            0.1,
+            0.24
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Attack_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Attack_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Attack_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Attack_03.png"
+          ]
+        },
+        {
+          "name": "Hurt",
+          "frames": [
+            "ForestMineMonsters20_ForgeAutomaton_Hurt_00.png",
+            "ForestMineMonsters20_ForgeAutomaton_Hurt_01.png",
+            "ForestMineMonsters20_ForgeAutomaton_Hurt_02.png",
+            "ForestMineMonsters20_ForgeAutomaton_Hurt_03.png"
+          ],
+          "durations": [
+            0.1,
+            0.14,
+            0.12,
+            0.14
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Hurt_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Hurt_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Hurt_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Hurt_03.png"
+          ]
+        },
+        {
+          "name": "Death",
+          "frames": [
+            "ForestMineMonsters20_ForgeAutomaton_Death_00.png",
+            "ForestMineMonsters20_ForgeAutomaton_Death_01.png",
+            "ForestMineMonsters20_ForgeAutomaton_Death_02.png",
+            "ForestMineMonsters20_ForgeAutomaton_Death_03.png"
+          ],
+          "durations": [
+            0.14,
+            0.18,
+            0.22,
+            0.65
+          ],
+          "loop": false,
+          "fps": 8,
+          "unity_frames": [
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Death_00.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Death_01.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Death_02.png",
+            "ForestMineMonsters20_Sprites/ForestMineMonsters20_ForgeAutomaton_Death_03.png"
+          ]
+        }
+      ]
+    }
+  ]
+}

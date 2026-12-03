@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 24265268dee31954783f8283296be76e
+DefaultImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 410974
+  packageName: Pixel Floating Dust Particles URP
+  packageVersion: 1.0
+  assetPath: Assets/PixelFloatingDustParticlesVFXEffects/Materials/DustPixelEffect_Graph.shadergraph
+  uploadId: 1004422

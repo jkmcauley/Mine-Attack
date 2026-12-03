@@ -1,0 +1,790 @@
+{
+  "name": "Mine to Forge - Reforged Pixel Kit",
+  "version": "2.0.0",
+  "targetUnity": "2022.3 LTS or later; Built-in 2D",
+  "stations": [
+    "Furnace",
+    "Anvil",
+    "IronDeposit",
+    "Minecart",
+    "Bellows",
+    "QuenchBarrel",
+    "Grindstone",
+    "CastingStation"
+  ],
+  "inventory": [
+    "IronOre",
+    "CopperOre",
+    "Coal",
+    "GoldOre",
+    "IronIngot",
+    "CopperIngot",
+    "GoldIngot",
+    "SteelIngot",
+    "Wood",
+    "Pickaxe",
+    "Hammer",
+    "Tongs",
+    "Sword",
+    "Axe",
+    "Shield",
+    "Nails"
+  ],
+  "uniqueVisualAssets": 24,
+  "animationSequences": 8,
+  "framesPerSequence": 4,
+  "totalSpriteFrames": 48,
+  "nativeClips": 8,
+  "nativeControllers": 8,
+  "prefabs": 24,
+  "nativeDemoScenes": 1,
+  "sources": [
+    {
+      "file": "Art/Stations_Mine.png",
+      "width": 1402,
+      "height": 1122,
+      "sha256": "65baeec0ccba4e7982739c0fe01a05ddd401c878a3b87701122917606061c98c",
+      "source": "exec-b3a765ea-a8e7-4dcb-9318-5dc83377c879.png",
+      "sprites": 16
+    },
+    {
+      "file": "Art/Stations_Forge.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "13e40c110fbe1cec140adb1079b667e609213422c1201cc4439ba4f1155b5126",
+      "source": "exec-008eb29d-7ec0-4ba1-a28b-c0339ffedb41.png",
+      "sprites": 16
+    },
+    {
+      "file": "Art/Inventory.png",
+      "width": 1536,
+      "height": 1024,
+      "sha256": "9715698518ddfdfd7b424120e200a5f08f03b154be2974fe0f0c6ae2a1c4bff4",
+      "source": "exec-eca3140a-b4f1-401f-9599-320673616d57.png",
+      "sprites": 16
+    }
+  ],
+  "sprites": {
+    "Furnace_00": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300000,
+      "rect": {
+        "x": 0,
+        "y": 822,
+        "width": 350,
+        "height": 300
+      },
+      "pivot": [
+        0.54,
+        0.1
+      ]
+    },
+    "Furnace_01": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300002,
+      "rect": {
+        "x": 350,
+        "y": 822,
+        "width": 350,
+        "height": 300
+      },
+      "pivot": [
+        0.54,
+        0.1
+      ]
+    },
+    "Furnace_02": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300004,
+      "rect": {
+        "x": 700,
+        "y": 822,
+        "width": 350,
+        "height": 300
+      },
+      "pivot": [
+        0.54,
+        0.1
+      ]
+    },
+    "Furnace_03": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300006,
+      "rect": {
+        "x": 1050,
+        "y": 822,
+        "width": 352,
+        "height": 300
+      },
+      "pivot": [
+        0.54,
+        0.1
+      ]
+    },
+    "Anvil_00": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300008,
+      "rect": {
+        "x": 0,
+        "y": 492,
+        "width": 350,
+        "height": 330
+      },
+      "pivot": [
+        0.54,
+        0.115
+      ]
+    },
+    "Anvil_01": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300010,
+      "rect": {
+        "x": 350,
+        "y": 492,
+        "width": 350,
+        "height": 330
+      },
+      "pivot": [
+        0.54,
+        0.115
+      ]
+    },
+    "Anvil_02": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300012,
+      "rect": {
+        "x": 700,
+        "y": 492,
+        "width": 350,
+        "height": 330
+      },
+      "pivot": [
+        0.54,
+        0.115
+      ]
+    },
+    "Anvil_03": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300014,
+      "rect": {
+        "x": 1050,
+        "y": 492,
+        "width": 352,
+        "height": 330
+      },
+      "pivot": [
+        0.54,
+        0.115
+      ]
+    },
+    "IronDeposit_00": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300016,
+      "rect": {
+        "x": 0,
+        "y": 242,
+        "width": 350,
+        "height": 250
+      },
+      "pivot": [
+        0.54,
+        0.188
+      ]
+    },
+    "IronDeposit_01": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300018,
+      "rect": {
+        "x": 350,
+        "y": 242,
+        "width": 350,
+        "height": 250
+      },
+      "pivot": [
+        0.54,
+        0.188
+      ]
+    },
+    "IronDeposit_02": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300020,
+      "rect": {
+        "x": 700,
+        "y": 242,
+        "width": 350,
+        "height": 250
+      },
+      "pivot": [
+        0.54,
+        0.188
+      ]
+    },
+    "IronDeposit_03": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300022,
+      "rect": {
+        "x": 1050,
+        "y": 242,
+        "width": 352,
+        "height": 250
+      },
+      "pivot": [
+        0.54,
+        0.188
+      ]
+    },
+    "Minecart_00": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300024,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 350,
+        "height": 242
+      },
+      "pivot": [
+        0.54,
+        0.202
+      ]
+    },
+    "Minecart_01": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300026,
+      "rect": {
+        "x": 350,
+        "y": 0,
+        "width": 350,
+        "height": 242
+      },
+      "pivot": [
+        0.54,
+        0.202
+      ]
+    },
+    "Minecart_02": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300028,
+      "rect": {
+        "x": 700,
+        "y": 0,
+        "width": 350,
+        "height": 242
+      },
+      "pivot": [
+        0.54,
+        0.202
+      ]
+    },
+    "Minecart_03": {
+      "sheet": "Art/Stations_Mine.png",
+      "guid": "db7a1435adeb4100a90704ac937067b6",
+      "fileID": 21300030,
+      "rect": {
+        "x": 1050,
+        "y": 0,
+        "width": 352,
+        "height": 242
+      },
+      "pivot": [
+        0.54,
+        0.202
+      ]
+    },
+    "Bellows_00": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300000,
+      "rect": {
+        "x": 0,
+        "y": 784,
+        "width": 400,
+        "height": 240
+      },
+      "pivot": [
+        0.52,
+        0.08
+      ]
+    },
+    "Bellows_01": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300002,
+      "rect": {
+        "x": 400,
+        "y": 784,
+        "width": 390,
+        "height": 240
+      },
+      "pivot": [
+        0.52,
+        0.08
+      ]
+    },
+    "Bellows_02": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300004,
+      "rect": {
+        "x": 790,
+        "y": 784,
+        "width": 390,
+        "height": 240
+      },
+      "pivot": [
+        0.52,
+        0.08
+      ]
+    },
+    "Bellows_03": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300006,
+      "rect": {
+        "x": 1180,
+        "y": 784,
+        "width": 356,
+        "height": 240
+      },
+      "pivot": [
+        0.52,
+        0.08
+      ]
+    },
+    "QuenchBarrel_00": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300008,
+      "rect": {
+        "x": 0,
+        "y": 484,
+        "width": 400,
+        "height": 300
+      },
+      "pivot": [
+        0.52,
+        0.03
+      ]
+    },
+    "QuenchBarrel_01": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300010,
+      "rect": {
+        "x": 400,
+        "y": 484,
+        "width": 390,
+        "height": 300
+      },
+      "pivot": [
+        0.52,
+        0.03
+      ]
+    },
+    "QuenchBarrel_02": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300012,
+      "rect": {
+        "x": 790,
+        "y": 484,
+        "width": 390,
+        "height": 300
+      },
+      "pivot": [
+        0.52,
+        0.03
+      ]
+    },
+    "QuenchBarrel_03": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300014,
+      "rect": {
+        "x": 1180,
+        "y": 484,
+        "width": 356,
+        "height": 300
+      },
+      "pivot": [
+        0.52,
+        0.03
+      ]
+    },
+    "Grindstone_00": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300016,
+      "rect": {
+        "x": 0,
+        "y": 254,
+        "width": 400,
+        "height": 230
+      },
+      "pivot": [
+        0.52,
+        0.03
+      ]
+    },
+    "Grindstone_01": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300018,
+      "rect": {
+        "x": 400,
+        "y": 254,
+        "width": 390,
+        "height": 230
+      },
+      "pivot": [
+        0.52,
+        0.03
+      ]
+    },
+    "Grindstone_02": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300020,
+      "rect": {
+        "x": 790,
+        "y": 254,
+        "width": 390,
+        "height": 230
+      },
+      "pivot": [
+        0.52,
+        0.03
+      ]
+    },
+    "Grindstone_03": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300022,
+      "rect": {
+        "x": 1180,
+        "y": 254,
+        "width": 356,
+        "height": 230
+      },
+      "pivot": [
+        0.52,
+        0.03
+      ]
+    },
+    "CastingStation_00": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300024,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 400,
+        "height": 254
+      },
+      "pivot": [
+        0.52,
+        0.08
+      ]
+    },
+    "CastingStation_01": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300026,
+      "rect": {
+        "x": 400,
+        "y": 0,
+        "width": 390,
+        "height": 254
+      },
+      "pivot": [
+        0.52,
+        0.08
+      ]
+    },
+    "CastingStation_02": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300028,
+      "rect": {
+        "x": 790,
+        "y": 0,
+        "width": 390,
+        "height": 254
+      },
+      "pivot": [
+        0.52,
+        0.08
+      ]
+    },
+    "CastingStation_03": {
+      "sheet": "Art/Stations_Forge.png",
+      "guid": "0a945e00a945a53df49c95bd6d7cf357",
+      "fileID": 21300030,
+      "rect": {
+        "x": 1180,
+        "y": 0,
+        "width": 356,
+        "height": 254
+      },
+      "pivot": [
+        0.52,
+        0.08
+      ]
+    },
+    "IronOre": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300000,
+      "rect": {
+        "x": 0,
+        "y": 744,
+        "width": 430,
+        "height": 280
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "CopperOre": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300002,
+      "rect": {
+        "x": 430,
+        "y": 744,
+        "width": 340,
+        "height": 280
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Coal": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300004,
+      "rect": {
+        "x": 770,
+        "y": 744,
+        "width": 330,
+        "height": 280
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "GoldOre": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300006,
+      "rect": {
+        "x": 1100,
+        "y": 744,
+        "width": 436,
+        "height": 280
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "IronIngot": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300008,
+      "rect": {
+        "x": 0,
+        "y": 524,
+        "width": 430,
+        "height": 220
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "CopperIngot": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300010,
+      "rect": {
+        "x": 430,
+        "y": 524,
+        "width": 340,
+        "height": 220
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "GoldIngot": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300012,
+      "rect": {
+        "x": 770,
+        "y": 524,
+        "width": 330,
+        "height": 220
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "SteelIngot": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300014,
+      "rect": {
+        "x": 1100,
+        "y": 524,
+        "width": 436,
+        "height": 220
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Wood": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300016,
+      "rect": {
+        "x": 0,
+        "y": 289,
+        "width": 430,
+        "height": 235
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Pickaxe": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300018,
+      "rect": {
+        "x": 430,
+        "y": 289,
+        "width": 340,
+        "height": 235
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Hammer": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300020,
+      "rect": {
+        "x": 770,
+        "y": 289,
+        "width": 330,
+        "height": 235
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Tongs": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300022,
+      "rect": {
+        "x": 1100,
+        "y": 289,
+        "width": 436,
+        "height": 235
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Sword": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300024,
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 430,
+        "height": 289
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Axe": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300026,
+      "rect": {
+        "x": 430,
+        "y": 0,
+        "width": 340,
+        "height": 289
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Shield": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300028,
+      "rect": {
+        "x": 770,
+        "y": 0,
+        "width": 330,
+        "height": 289
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    },
+    "Nails": {
+      "sheet": "Art/Inventory.png",
+      "guid": "bc06e2c353734a4944d5c9ec84e6d9ac",
+      "fileID": 21300030,
+      "rect": {
+        "x": 1100,
+        "y": 0,
+        "width": 436,
+        "height": 289
+      },
+      "pivot": [
+        0.5,
+        0.5
+      ]
+    }
+  },
+  "runtimeVerified": false
+}

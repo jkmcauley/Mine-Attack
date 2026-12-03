@@ -136,3 +136,15 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# OS and editor
+.DS_Store
+.idea/
+.vscode/
+
+# Signing secrets. Back these up outside this public repo.
+Keystore/
+*.keystore
+*.jks
+*.pfx
+pass.txt

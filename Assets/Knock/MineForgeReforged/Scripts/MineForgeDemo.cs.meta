@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c9b75d184c25e129d2b1976d69ab9080
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 421690
+  packageName: Mine to Forge - Reforged Pixel Kit
+  packageVersion: 2.0.0
+  assetPath: Assets/Knock/MineForgeReforged/Scripts/MineForgeDemo.cs
+  uploadId: 1034776

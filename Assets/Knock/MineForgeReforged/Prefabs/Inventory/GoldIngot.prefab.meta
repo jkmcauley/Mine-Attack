@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: f3d098d0d9d19844ec74a84ff4a67443
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 421690
+  packageName: Mine to Forge - Reforged Pixel Kit
+  packageVersion: 2.0.0
+  assetPath: Assets/Knock/MineForgeReforged/Prefabs/Inventory/GoldIngot.prefab
+  uploadId: 1034776

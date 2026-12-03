@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: df50d5b013247e04385cbf94c631ca6f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 410974
+  packageName: Pixel Floating Dust Particles URP
+  packageVersion: 1.0
+  assetPath: Assets/PixelFloatingDustParticlesVFXEffects/Prefabs/PIXEL_DUST_DisturbedBurst_VFX.prefab
+  uploadId: 1004422

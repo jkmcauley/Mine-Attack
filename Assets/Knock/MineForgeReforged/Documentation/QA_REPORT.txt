@@ -1,0 +1,18 @@
+MINE TO FORGE - REFORGED PIXEL KIT 2.0.0
+OFFLINE QA / TWO PASSES
+
+PASS: Every asset/folder has a unique .meta GUID; no missing asset metafiles
+PASS: 3 newly selected RGBA source sheets decode; original image bytes preserved; transparent gutters present
+PASS: 48 sprite rectangles contain visible pixels, stay in source bounds and do not cut opaque sprite edges
+PASS: 3 C# sources parse without syntax errors (not a Unity compilation check)
+PASS: Native demo scene has 8 preplaced sprites and animators, a camera, and explicitly wired control references
+PASS: Opaque bounds for all 32 station frames fit the orthographic view and avoid demo header/button regions at reference aspect
+PASS: Unitypackage gzip/tar roundtrip: all serialized assets/folders retain exact bytes and safe import paths
+PASS: All archive-local scene/prefab/controller/clip GUID and fileID references resolve, including 48 sprite subassets
+PASS: 8 native clips each bind four distinct authored source frames with 6 fps looping settings
+PASS: Full delivery ZIP CRC passes and embedded Unitypackage matches the checked package
+
+NOT RUN: Unity import, Unity C# compilation, Play Mode, builds, Asset Store Tools Validator.
+NOT VERIFIED: URP / HDRP.
+This report is a file/reference/format inspection, not a runtime certification.
+Before resubmission run the included Editor validation and test every demo control in a clean Unity project.

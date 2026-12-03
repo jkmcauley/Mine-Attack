@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 76f0c1bfc588416467f01fb2a05b0f64
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 421690
+  packageName: Mine to Forge - Reforged Pixel Kit
+  packageVersion: 2.0.0
+  assetPath: Assets/Knock/MineForgeReforged/Animators/CastingStation.controller
+  uploadId: 1034776

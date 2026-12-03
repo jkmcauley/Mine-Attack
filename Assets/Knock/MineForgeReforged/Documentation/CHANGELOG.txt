@@ -1,0 +1,7 @@
+2.0.0 - Rebuilt release candidate
+- New coarse pixel-style art for 8 stations and 16 inventory designs.
+- New 8 native animation clips, controllers and 24 prefabs.
+- New serialized demo scene with visible sprites, camera and wired references.
+- New production loop, pause, speed, selected-animation frame stepping.
+- New bilingual setup guide and explicit Editor validation menu.
+- Supersedes v.1 content; actual Unity verification remains required.

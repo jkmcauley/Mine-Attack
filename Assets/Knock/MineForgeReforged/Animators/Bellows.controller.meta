@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e3b6d9f17b321f1677ba86de4c1fa83b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 421690
+  packageName: Mine to Forge - Reforged Pixel Kit
+  packageVersion: 2.0.0
+  assetPath: Assets/Knock/MineForgeReforged/Animators/Bellows.controller
+  uploadId: 1034776

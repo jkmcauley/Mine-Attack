@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c3a91e7b4d2f48e6a0b5c7d9e1f3b481, type: 3}
+  m_Name: Level2
+  m_EditorClassIdentifier: Assembly-CSharp::Project.Settings.LevelDifficulty
+  <SurfaceSlimes>k__BackingField: 1
+  <SlimeRefill>k__BackingField: 20
+  <BatInterval>k__BackingField: 50
+  <PowerupDuration>k__BackingField: 10
+  <StarInterval>k__BackingField: 30
+  <ShieldHits>k__BackingField: 4
+  <ShieldInterval>k__BackingField: 26
+  <PotionInterval>k__BackingField: 28
+  <EnemyDamageScale>k__BackingField: 1.15
+  <EnemyHealthScale>k__BackingField: 1.25
+  <SwordHits>k__BackingField: 4
+  <MossSwings>k__BackingField: 5

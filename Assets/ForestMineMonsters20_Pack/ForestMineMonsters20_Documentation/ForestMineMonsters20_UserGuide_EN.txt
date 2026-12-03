@@ -1,0 +1,18 @@
+FOREST & MINE MONSTERS - USER GUIDE
+Contents
+1. Import and scenes
+2. Autonomous habitat
+3. Inspection showcase
+4. Included assets and integration
+5. Limits
+
+1. Import and scenes
+Import ForestMineMonsters20_Unity_v1.0.unitypackage once. In Assets/ForestMineMonsters20_Pack/ForestMineMonsters20_Scenes, open ForestMineMonsters20_Habitat and press Play. The separate ForestMineMonsters20_Showcase scene inspects assets. Do not install duplicate copies under different folders.
+2. Autonomous habitat
+No player exists. Monsters wander and idle in three regions. Nearby monsters encounter each other, attack and react at the strike frame. After three hits a monster collapses, holds the final pose, and respawns after five seconds. Pause, speed, name labels, encounter toggle and reset are available. Turning encounters off keeps wandering and idle behavior.
+3. Inspection showcase
+Select one of 20 monsters, then Idle, Move, Attack, Hurt or Death. Use pause and frame stepping for individual inspection. Non-looping actions hold their final frame.
+4. Included assets and integration
+20 unique monster designs, 100 animation clips, 400 transparent 128x128 PNG frames, 20 controllers and prefabs, two demo scenes, one 1024x576 background. Point filtering, no mipmaps or texture compression. Sprite PPU: 64. Left-facing sprites use horizontal mirroring. Animator states: Idle, Move, Attack, Hurt, Death. Controllers contain independent states: the consumer selects states explicitly. The demo uses exported sprite frames and durations directly rather than controlling prefab Animators. ForestMineMonsters20_World is the scene controller; species stores the sprite clips; gallery selects inspection mode; encounters enables interactions; playbackSpeed adjusts time. Demo logic is intended for presentation, not a complete combat/navigation framework.
+5. Limits
+Side-view artwork; no independently drawn up/down directions. Background is a single demo image, not a tilemap. No audio, player, loot, multiplayer, pathfinding or gameplay editor. Individual poses and foot contact may require further artistic refinement for a production game.

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9cca3cceabc8bf61c88ff4e9a6e4f0ec
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 421690
+  packageName: Mine to Forge - Reforged Pixel Kit
+  packageVersion: 2.0.0
+  assetPath: Assets/Knock/MineForgeReforged/Animations/Furnace.anim
+  uploadId: 1034776

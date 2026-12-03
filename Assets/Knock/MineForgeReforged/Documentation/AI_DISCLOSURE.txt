@@ -1,0 +1,12 @@
+AI-assisted artwork disclosure
+Artwork sheets were newly generated with ChatGPT image generation for this pack.
+The user requested a simpler, coarse low-resolution pixel-art visual direction.
+Only the selected low-detail source sheets are included. Earlier detailed art
+and discarded generations are not part of this package.
+Work after generation: visual selection, source-aware sprite rectangles and
+pivots, native clip/controller/prefab/scene serialization, production model,
+interactive demo UI, documentation, media layout and offline validation.
+Source image pixels were not redrawn or replaced by extracted previews.
+The preview boards/GIF consume the actual atlas sprite rectangles; they are
+asset layout/animation previews, not Unity Editor runtime captures.
+No hand-drawn, runtime-tested or guaranteed approval claim is made.

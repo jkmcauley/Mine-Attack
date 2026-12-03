@@ -1,0 +1,1222 @@
+fileFormatVersion: 2
+guid: 2551baa070266416694f75d116e4b3cd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5982540145247893107
+    second: Pad21_0
+  - first:
+      213: -3614653718566985505
+    second: Pad21_1
+  - first:
+      213: 3328665608207720866
+    second: Pad21_2
+  - first:
+      213: 1598644119247539407
+    second: Pad21_3
+  - first:
+      213: -5661827446457324940
+    second: Pad21_4
+  - first:
+      213: -6874808687764929232
+    second: Pad21_5
+  - first:
+      213: 6205873928486260785
+    second: Pad21_6
+  - first:
+      213: 2731388870938919556
+    second: Pad21_7
+  - first:
+      213: 5212136174424678306
+    second: Pad21_8
+  - first:
+      213: -8956422948769988629
+    second: Pad21_9
+  - first:
+      213: 1294754910112364614
+    second: Pad21_10
+  - first:
+      213: -660056312519125982
+    second: Pad21_11
+  - first:
+      213: -6218518260874755209
+    second: Pad21_12
+  - first:
+      213: -1328617865858514634
+    second: Pad21_13
+  - first:
+      213: -7247650663785690767
+    second: Pad21_14
+  - first:
+      213: -7762932800941030003
+    second: Pad21_15
+  - first:
+      213: -3726481623333262848
+    second: Pad21_16
+  - first:
+      213: 3254266769951873620
+    second: Pad21_17
+  - first:
+      213: 2009062687629770767
+    second: Pad21_18
+  - first:
+      213: 6743725216710206171
+    second: Pad21_19
+  - first:
+      213: -7973640439444991579
+    second: Pad21_20
+  - first:
+      213: -6231470355600205909
+    second: Pad21_21
+  - first:
+      213: -1070864615183641473
+    second: Pad21_22
+  - first:
+      213: -6496804641503801742
+    second: Pad21_23
+  - first:
+      213: 1106873344294473361
+    second: Pad21_24
+  - first:
+      213: 7170429753123644585
+    second: Pad21_25
+  - first:
+      213: -6724975169679781064
+    second: Pad21_26
+  - first:
+      213: 8155367832023325386
+    second: Pad21_27
+  - first:
+      213: -7474244380365353939
+    second: Pad21_28
+  - first:
+      213: 9169685581925207942
+    second: Pad21_29
+  - first:
+      213: 1440464202465243473
+    second: Pad21_30
+  - first:
+      213: 4106625154549672065
+    second: Pad21_31
+  - first:
+      213: -9204627704653604772
+    second: Pad21_32
+  - first:
+      213: 5782640168398176135
+    second: Pad21_33
+  - first:
+      213: -1088547715075517573
+    second: Pad21_34
+  - first:
+      213: 4932402642888036523
+    second: Pad21_35
+  - first:
+      213: -7016515003898392612
+    second: Pad21_36
+  - first:
+      213: -7435014091139881222
+    second: Pad21_37
+  - first:
+      213: -2476044318614856713
+    second: Pad21_38
+  - first:
+      213: -7142308212507711922
+    second: Pad21_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pad21_0
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 470
+        width: 64
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d894cfb4f6fb9fca0800000000000000
+      internalID: -5982540145247893107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_1
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 495
+        width: 67
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd025ce189b26ddc0800000000000000
+      internalID: -3614653718566985505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_2
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 464
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1e7411cbbc13e20800000000000000
+      internalID: 3328665608207720866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_3
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 495
+        width: 67
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcc44024b568f2610800000000000000
+      internalID: 1598644119247539407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 464
+        width: 58
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47aaa526fe52d61b0800000000000000
+      internalID: -5661827446457324940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_5
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 442
+        width: 73
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 035800b3ce5c790a0800000000000000
+      internalID: -6874808687764929232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_6
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 53
+        width: 406
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13018443571bf1650800000000000000
+      internalID: 6205873928486260785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_7
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 408
+        width: 74
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48205c3e4b7d7e520800000000000000
+      internalID: 2731388870938919556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_8
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 442
+        width: 67
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afdb8d4c3a355840800000000000000
+      internalID: 5212136174424678306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_9
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 408
+        width: 49
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef786008c464b380800000000000000
+      internalID: -8956422948769988629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_10
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 431
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648b0781bb4e7f110800000000000000
+      internalID: 1294754910112364614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_11
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 311
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2241b88e74207d6f0800000000000000
+      internalID: -660056312519125982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_12
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 379
+        width: 47
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 773c74fb69263b9a0800000000000000
+      internalID: -6218518260874755209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_13
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 363
+        width: 58
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631044f171dcf8de0800000000000000
+      internalID: -1328617865858514634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_14
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 363
+        width: 70
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1790ee8fe1c2b6b90800000000000000
+      internalID: -7247650663785690767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_15
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 319
+        width: 34
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d858ea05fb5844490800000000000000
+      internalID: -7762932800941030003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 255
+        width: 47
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00a233315b0e84cc0800000000000000
+      internalID: -3726481623333262848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_17
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 311
+        width: 29
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ad65ba26a792d20800000000000000
+      internalID: 3254266769951873620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_18
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 255
+        width: 47
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f000aa3bedf91eb10800000000000000
+      internalID: 2009062687629770767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_19
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 188
+        width: 16
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd22bd4da56869d50800000000000000
+      internalID: 6743725216710206171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_20
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 197
+        width: 35
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a111383440f75190800000000000000
+      internalID: -7973640439444991579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_21
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 132
+        width: 29
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba792123abe5589a0800000000000000
+      internalID: -6231470355600205909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_22
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 131
+        width: 29
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7491716e468321f0800000000000000
+      internalID: -1070864615183641473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_23
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 197
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27e8e00a996b6d5a0800000000000000
+      internalID: -6496804641503801742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_24
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 188
+        width: 16
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19e450231776c5f00800000000000000
+      internalID: 1106873344294473361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_25
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 127
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4a3d1bedb728360800000000000000
+      internalID: 7170429753123644585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_26
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 74
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8331aefa6b61ca2a0800000000000000
+      internalID: -6724975169679781064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_27
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 98
+        width: 61
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acad56095dfad2170800000000000000
+      internalID: 8155367832023325386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_28
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 98
+        width: 61
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c0dd71656264890800000000000000
+      internalID: -7474244380365353939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_29
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 74
+        width: 46
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f4ca42474414f70800000000000000
+      internalID: 9169685581925207942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_30
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 127
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1517b9b6f8e8df310800000000000000
+      internalID: 1440464202465243473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_31
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 33
+        width: 57
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188ed9af1d9adf830800000000000000
+      internalID: 4106625154549672065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_32
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 44
+        width: 49
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58176eeed7924080800000000000000
+      internalID: -9204627704653604772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_33
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 8
+        width: 72
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78f374d6890104050800000000000000
+      internalID: 5782640168398176135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_34
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 12
+        width: 57
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b735cd9de93b4e0f0800000000000000
+      internalID: -1088547715075517573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_35
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 66
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba01a8a121a637440800000000000000
+      internalID: 4932402642888036523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_36
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 40
+        width: 66
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf007f67c450ae90800000000000000
+      internalID: -7016515003898392612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_37
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 33
+        width: 73
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af66595931681d890800000000000000
+      internalID: -7435014091139881222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_38
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 66
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb56d49fc253add0800000000000000
+      internalID: -2476044318614856713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pad21_39
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 8
+        width: 64
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e466f15b58c61ec90800000000000000
+      internalID: -7142308212507711922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pad21_0: -5982540145247893107
+      Pad21_1: -3614653718566985505
+      Pad21_10: 1294754910112364614
+      Pad21_11: -660056312519125982
+      Pad21_12: -6218518260874755209
+      Pad21_13: -1328617865858514634
+      Pad21_14: -7247650663785690767
+      Pad21_15: -7762932800941030003
+      Pad21_16: -3726481623333262848
+      Pad21_17: 3254266769951873620
+      Pad21_18: 2009062687629770767
+      Pad21_19: 6743725216710206171
+      Pad21_2: 3328665608207720866
+      Pad21_20: -7973640439444991579
+      Pad21_21: -6231470355600205909
+      Pad21_22: -1070864615183641473
+      Pad21_23: -6496804641503801742
+      Pad21_24: 1106873344294473361
+      Pad21_25: 7170429753123644585
+      Pad21_26: -6724975169679781064
+      Pad21_27: 8155367832023325386
+      Pad21_28: -7474244380365353939
+      Pad21_29: 9169685581925207942
+      Pad21_3: 1598644119247539407
+      Pad21_30: 1440464202465243473
+      Pad21_31: 4106625154549672065
+      Pad21_32: -9204627704653604772
+      Pad21_33: 5782640168398176135
+      Pad21_34: -1088547715075517573
+      Pad21_35: 4932402642888036523
+      Pad21_36: -7016515003898392612
+      Pad21_37: -7435014091139881222
+      Pad21_38: -2476044318614856713
+      Pad21_39: -7142308212507711922
+      Pad21_4: -5661827446457324940
+      Pad21_5: -6874808687764929232
+      Pad21_6: 6205873928486260785
+      Pad21_7: 2731388870938919556
+      Pad21_8: 5212136174424678306
+      Pad21_9: -8956422948769988629
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

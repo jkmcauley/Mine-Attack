@@ -1,0 +1,1950 @@
+fileFormatVersion: 2
+guid: dfe4d9416919940d5ae25699adb99561
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8065223059216233367
+    second: Dwarf_2_Spritelist_0
+  - first:
+      213: -1877205280444723681
+    second: Dwarf_2_Spritelist_1
+  - first:
+      213: 4756298072896377647
+    second: Dwarf_2_Spritelist_2
+  - first:
+      213: -7332524054247076641
+    second: Dwarf_2_Spritelist_3
+  - first:
+      213: 6904804305610157885
+    second: Dwarf_2_Spritelist_4
+  - first:
+      213: 8786013805776724103
+    second: Dwarf_2_Spritelist_5
+  - first:
+      213: 8174519208671915256
+    second: Dwarf_2_Spritelist_6
+  - first:
+      213: 1991862203122420472
+    second: Dwarf_2_Spritelist_7
+  - first:
+      213: -6238414798059003743
+    second: Dwarf_2_Spritelist_8
+  - first:
+      213: -1647082386404015303
+    second: Dwarf_2_Spritelist_9
+  - first:
+      213: -8966917097029854500
+    second: Dwarf_2_Spritelist_10
+  - first:
+      213: 2259440367934161727
+    second: Dwarf_2_Spritelist_11
+  - first:
+      213: -678910233856853339
+    second: Dwarf_2_Spritelist_12
+  - first:
+      213: -1569721694596256221
+    second: Dwarf_2_Spritelist_13
+  - first:
+      213: -319156159826980269
+    second: Dwarf_2_Spritelist_14
+  - first:
+      213: -3434693400294331792
+    second: Dwarf_2_Spritelist_15
+  - first:
+      213: -8977046933579714696
+    second: Dwarf_2_Spritelist_16
+  - first:
+      213: 2432463983034488132
+    second: Dwarf_2_Spritelist_17
+  - first:
+      213: 7759441391945221560
+    second: Dwarf_2_Spritelist_18
+  - first:
+      213: 8351113822116431022
+    second: Dwarf_2_Spritelist_19
+  - first:
+      213: 8168547958317008648
+    second: Dwarf_2_Spritelist_20
+  - first:
+      213: -1097020958576950563
+    second: Dwarf_2_Spritelist_21
+  - first:
+      213: -158062778551906
+    second: Dwarf_2_Spritelist_22
+  - first:
+      213: -4677080448317017499
+    second: Dwarf_2_Spritelist_23
+  - first:
+      213: 5748283893365879784
+    second: Dwarf_2_Spritelist_24
+  - first:
+      213: -7169351834313572038
+    second: Dwarf_2_Spritelist_25
+  - first:
+      213: 6970745032179358021
+    second: Dwarf_2_Spritelist_26
+  - first:
+      213: 9169498772420325259
+    second: Dwarf_2_Spritelist_27
+  - first:
+      213: 4257167551910043403
+    second: Dwarf_2_Spritelist_28
+  - first:
+      213: 6362577505855405743
+    second: Dwarf_2_Spritelist_29
+  - first:
+      213: -8207381883422918617
+    second: Dwarf_2_Spritelist_30
+  - first:
+      213: 4389497681013276404
+    second: Dwarf_2_Spritelist_31
+  - first:
+      213: -6452462536179512225
+    second: Dwarf_2_Spritelist_32
+  - first:
+      213: -3836530563187743538
+    second: Dwarf_2_Spritelist_33
+  - first:
+      213: -5471147050316620149
+    second: Dwarf_2_Spritelist_34
+  - first:
+      213: 7637108739604162794
+    second: Dwarf_2_Spritelist_35
+  - first:
+      213: 3405581031374091436
+    second: Dwarf_2_Spritelist_36
+  - first:
+      213: 5091601556907301089
+    second: Dwarf_2_Spritelist_37
+  - first:
+      213: 4863702999114017742
+    second: Dwarf_2_Spritelist_38
+  - first:
+      213: -8839450336926296267
+    second: Dwarf_2_Spritelist_39
+  - first:
+      213: -1468394755378352307
+    second: Dwarf_2_Spritelist_40
+  - first:
+      213: -4908587092144235482
+    second: Dwarf_2_Spritelist_41
+  - first:
+      213: -4264194755270466119
+    second: Dwarf_2_Spritelist_42
+  - first:
+      213: 456885137584475113
+    second: Dwarf_2_Spritelist_43
+  - first:
+      213: -2727705346048969737
+    second: Dwarf_2_Spritelist_44
+  - first:
+      213: 2293333422358297369
+    second: Dwarf_2_Spritelist_45
+  - first:
+      213: -4525531716714291684
+    second: Dwarf_2_Spritelist_46
+  - first:
+      213: 2603625478150121609
+    second: Dwarf_2_Spritelist_47
+  - first:
+      213: -8634127462497092361
+    second: Dwarf_2_Spritelist_48
+  - first:
+      213: -2262943110172231230
+    second: Dwarf_2_Spritelist_49
+  - first:
+      213: 1222168274491373887
+    second: Dwarf_2_Spritelist_50
+  - first:
+      213: -5494521174677760307
+    second: Dwarf_2_Spritelist_51
+  - first:
+      213: -423933083869144359
+    second: Dwarf_2_Spritelist_52
+  - first:
+      213: -5930775237999467211
+    second: Dwarf_2_Spritelist_53
+  - first:
+      213: -5199792017036236172
+    second: Dwarf_2_Spritelist_54
+  - first:
+      213: -189046221202387054
+    second: Dwarf_2_Spritelist_55
+  - first:
+      213: -5659956160067201496
+    second: Dwarf_2_Spritelist_56
+  - first:
+      213: -517022886183484712
+    second: Dwarf_2_Spritelist_57
+  - first:
+      213: 3614447527338772472
+    second: Dwarf_2_Spritelist_58
+  - first:
+      213: 5396681959952195580
+    second: Dwarf_2_Spritelist_59
+  - first:
+      213: 3039969211898507741
+    second: Dwarf_2_Spritelist_60
+  - first:
+      213: 6466228921206541170
+    second: Dwarf_2_Spritelist_61
+  - first:
+      213: 8955505705026961472
+    second: Dwarf_2_Spritelist_62
+  - first:
+      213: 5626488433877216900
+    second: Dwarf_2_Spritelist_63
+  - first:
+      213: 7590419469204571434
+    second: Dwarf_2_Spritelist_64
+  - first:
+      213: -7218589847314017424
+    second: Dwarf_2_Spritelist_65
+  - first:
+      213: -6432626784244575494
+    second: Dwarf_2_Spritelist_66
+  - first:
+      213: 698965594263125322
+    second: Dwarf_2_Spritelist_67
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: VisionOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: tvOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1153
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c8029eb52921090800000000000000
+      internalID: -8065223059216233367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_1
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1153
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1eca984eb3d2f5e0800000000000000
+      internalID: -1877205280444723681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_2
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1153
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f231dd8b5e3c10240800000000000000
+      internalID: 4756298072896377647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_3
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1153
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdc8897d834ad3a90800000000000000
+      internalID: -7332524054247076641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_4
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1153
+        width: 58
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f2b77ceeac2df50800000000000000
+      internalID: 6904804305610157885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_5
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1153
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780effc81013ee970800000000000000
+      internalID: 8786013805776724103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_6
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 1023
+        width: 56
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc2f7ae8e9b17170800000000000000
+      internalID: 8174519208671915256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_7
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 1023
+        width: 46
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa83a2de1484ab10800000000000000
+      internalID: 1991862203122420472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_8
+      rect:
+        serializedVersion: 2
+        x: 299
+        y: 1023
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a027203bc2bc69a0800000000000000
+      internalID: -6238414798059003743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_9
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 1023
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9330692db436429e0800000000000000
+      internalID: -1647082386404015303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_10
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1023
+        width: 61
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda9825b86c1f8380800000000000000
+      internalID: -8966917097029854500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_11
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 895
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33c4e92b052b5f10800000000000000
+      internalID: 2259440367934161727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_12
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 895
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5aab5944db60496f0800000000000000
+      internalID: -678910233856853339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_13
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 895
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ead5d7f6a373ae0800000000000000
+      internalID: -1569721694596256221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_14
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 895
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35292a1e921229bf0800000000000000
+      internalID: -319156159826980269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_15
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 895
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ae31bdc848550d0800000000000000
+      internalID: -3434693400294331792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_16
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 895
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fa8f7506f1b6380800000000000000
+      internalID: -8977046933579714696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_17
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 895
+        width: 36
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445d3b5da19d1c120800000000000000
+      internalID: 2432463983034488132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_18
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 895
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b58b5ea5d21fab60800000000000000
+      internalID: 7759441391945221560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_19
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 895
+        width: 36
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4ca1e66cd15e370800000000000000
+      internalID: 8351113822116431022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_20
+      rect:
+        serializedVersion: 2
+        x: 1193
+        y: 895
+        width: 36
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8074a3ad6138c5170800000000000000
+      internalID: 8168547958317008648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_21
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 767
+        width: 50
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2ccdc104996c0f0800000000000000
+      internalID: -1097020958576950563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_22
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 767
+        width: 46
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e917b342e307ffff0800000000000000
+      internalID: -158062778551906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_23
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 767
+        width: 50
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 562b32ccc1ca71fb0800000000000000
+      internalID: -4677080448317017499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_24
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 772
+        width: 49
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e33c2cceb106cf40800000000000000
+      internalID: 5748283893365879784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_25
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 767
+        width: 44
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a31c1f5dd78518c90800000000000000
+      internalID: -7169351834313572038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_26
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 767
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5499ed69caf0db060800000000000000
+      internalID: 6970745032179358021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_27
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 767
+        width: 40
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f6e7a2d8a904f70800000000000000
+      internalID: 9169498772420325259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_28
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 767
+        width: 45
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fdae0455f741b30800000000000000
+      internalID: 4257167551910043403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_29
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 771
+        width: 53
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faef66cf78a6c4850800000000000000
+      internalID: 6362577505855405743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_30
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 767
+        width: 44
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728b99e59a5891e80800000000000000
+      internalID: -8207381883422918617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_31
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 639
+        width: 61
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe723362e0aaec30800000000000000
+      internalID: 4389497681013276404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_32
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 639
+        width: 61
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c018c828f3476a0800000000000000
+      internalID: -6452462536179512225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_33
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 639
+        width: 59
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4e34397c7e1cac0800000000000000
+      internalID: -3836530563187743538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_34
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 646
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e93ffbeb49214b0800000000000000
+      internalID: -5471147050316620149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_35
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 649
+        width: 69
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae8232f7fe57cf960800000000000000
+      internalID: 7637108739604162794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_36
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 651
+        width: 45
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca47cdc87ed034f20800000000000000
+      internalID: 3405581031374091436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_37
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 646
+        width: 48
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e81949b3a009a640800000000000000
+      internalID: 5091601556907301089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_38
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 639
+        width: 66
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb6133db185f7340800000000000000
+      internalID: 4863702999114017742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_39
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 639
+        width: 61
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5371dc180c6f35580800000000000000
+      internalID: -8839450336926296267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_40
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 639
+        width: 51
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f60a7ffb63f9be0800000000000000
+      internalID: -1468394755378352307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_41
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 511
+        width: 79
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cdca7eb0231ebb0800000000000000
+      internalID: -4908587092144235482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_42
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 511
+        width: 82
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b52507767982d4c0800000000000000
+      internalID: -4264194755270466119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_43
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 511
+        width: 77
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebc0e8ac9e275600800000000000000
+      internalID: 456885137584475113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_44
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 547
+        width: 13
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f331d4907e352ad0800000000000000
+      internalID: -2727705346048969737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_45
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 511
+        width: 69
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b7237d89e83df10800000000000000
+      internalID: 2293333422358297369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_46
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 511
+        width: 67
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e1b7581e41231c0800000000000000
+      internalID: -4525531716714291684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_47
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 533
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9886b49e39fe12420800000000000000
+      internalID: 2603625478150121609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_48
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 529
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc7a6481da6d2880800000000000000
+      internalID: -8634127462497092361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_49
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 383
+        width: 48
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c9344b1b396890e0800000000000000
+      internalID: -2262943110172231230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_50
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 383
+        width: 46
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f397fc0029306f010800000000000000
+      internalID: 1222168274491373887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_51
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 383
+        width: 57
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc658745a1a8fb3b0800000000000000
+      internalID: -5494521174677760307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_52
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 414
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da91773b13ed1af0800000000000000
+      internalID: -423933083869144359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_53
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 383
+        width: 36
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535eb58f757a1bda0800000000000000
+      internalID: -5930775237999467211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_54
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 255
+        width: 29
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47aa4aec5b0a6d7b0800000000000000
+      internalID: -5199792017036236172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_55
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 255
+        width: 32
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f0a13a67f506df0800000000000000
+      internalID: -189046221202387054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_56
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 255
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82619e23cdbc371b0800000000000000
+      internalID: -5659956160067201496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_57
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 297
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d24940ac6a23d8f0800000000000000
+      internalID: -517022886183484712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_58
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 255
+        width: 45
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f7015e30e8192230800000000000000
+      internalID: 3614447527338772472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_59
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 127
+        width: 50
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff95b456add4ea40800000000000000
+      internalID: 5396681959952195580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_60
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 158
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1b55b44e3203a20800000000000000
+      internalID: 3039969211898507741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_61
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 127
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b8fdcb1f8acb950800000000000000
+      internalID: 6466228921206541170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_62
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 127
+        width: 59
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040cd1c8df8584c70800000000000000
+      internalID: 8955505705026961472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_63
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e68129b6d451e40800000000000000
+      internalID: 5626488433877216900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_64
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 0
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25c52e9a46965960800000000000000
+      internalID: 7590419469204571434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_65
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 0
+        width: 43
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0735b9397ca62db90800000000000000
+      internalID: -7218589847314017424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_66
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 0
+        width: 44
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af250707508bab6a0800000000000000
+      internalID: -6432626784244575494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dwarf_2_Spritelist_67
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 0
+        width: 56
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4df544318933b900800000000000000
+      internalID: 698965594263125322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Dwarf_2_Spritelist_0: -8065223059216233367
+      Dwarf_2_Spritelist_1: -1877205280444723681
+      Dwarf_2_Spritelist_10: -8966917097029854500
+      Dwarf_2_Spritelist_11: 2259440367934161727
+      Dwarf_2_Spritelist_12: -678910233856853339
+      Dwarf_2_Spritelist_13: -1569721694596256221
+      Dwarf_2_Spritelist_14: -319156159826980269
+      Dwarf_2_Spritelist_15: -3434693400294331792
+      Dwarf_2_Spritelist_16: -8977046933579714696
+      Dwarf_2_Spritelist_17: 2432463983034488132
+      Dwarf_2_Spritelist_18: 7759441391945221560
+      Dwarf_2_Spritelist_19: 8351113822116431022
+      Dwarf_2_Spritelist_2: 4756298072896377647
+      Dwarf_2_Spritelist_20: 8168547958317008648
+      Dwarf_2_Spritelist_21: -1097020958576950563
+      Dwarf_2_Spritelist_22: -158062778551906
+      Dwarf_2_Spritelist_23: -4677080448317017499
+      Dwarf_2_Spritelist_24: 5748283893365879784
+      Dwarf_2_Spritelist_25: -7169351834313572038
+      Dwarf_2_Spritelist_26: 6970745032179358021
+      Dwarf_2_Spritelist_27: 9169498772420325259
+      Dwarf_2_Spritelist_28: 4257167551910043403
+      Dwarf_2_Spritelist_29: 6362577505855405743
+      Dwarf_2_Spritelist_3: -7332524054247076641
+      Dwarf_2_Spritelist_30: -8207381883422918617
+      Dwarf_2_Spritelist_31: 4389497681013276404
+      Dwarf_2_Spritelist_32: -6452462536179512225
+      Dwarf_2_Spritelist_33: -3836530563187743538
+      Dwarf_2_Spritelist_34: -5471147050316620149
+      Dwarf_2_Spritelist_35: 7637108739604162794
+      Dwarf_2_Spritelist_36: 3405581031374091436
+      Dwarf_2_Spritelist_37: 5091601556907301089
+      Dwarf_2_Spritelist_38: 4863702999114017742
+      Dwarf_2_Spritelist_39: -8839450336926296267
+      Dwarf_2_Spritelist_4: 6904804305610157885
+      Dwarf_2_Spritelist_40: -1468394755378352307
+      Dwarf_2_Spritelist_41: -4908587092144235482
+      Dwarf_2_Spritelist_42: -4264194755270466119
+      Dwarf_2_Spritelist_43: 456885137584475113
+      Dwarf_2_Spritelist_44: -2727705346048969737
+      Dwarf_2_Spritelist_45: 2293333422358297369
+      Dwarf_2_Spritelist_46: -4525531716714291684
+      Dwarf_2_Spritelist_47: 2603625478150121609
+      Dwarf_2_Spritelist_48: -8634127462497092361
+      Dwarf_2_Spritelist_49: -2262943110172231230
+      Dwarf_2_Spritelist_5: 8786013805776724103
+      Dwarf_2_Spritelist_50: 1222168274491373887
+      Dwarf_2_Spritelist_51: -5494521174677760307
+      Dwarf_2_Spritelist_52: -423933083869144359
+      Dwarf_2_Spritelist_53: -5930775237999467211
+      Dwarf_2_Spritelist_54: -5199792017036236172
+      Dwarf_2_Spritelist_55: -189046221202387054
+      Dwarf_2_Spritelist_56: -5659956160067201496
+      Dwarf_2_Spritelist_57: -517022886183484712
+      Dwarf_2_Spritelist_58: 3614447527338772472
+      Dwarf_2_Spritelist_59: 5396681959952195580
+      Dwarf_2_Spritelist_6: 8174519208671915256
+      Dwarf_2_Spritelist_60: 3039969211898507741
+      Dwarf_2_Spritelist_61: 6466228921206541170
+      Dwarf_2_Spritelist_62: 8955505705026961472
+      Dwarf_2_Spritelist_63: 5626488433877216900
+      Dwarf_2_Spritelist_64: 7590419469204571434
+      Dwarf_2_Spritelist_65: -7218589847314017424
+      Dwarf_2_Spritelist_66: -6432626784244575494
+      Dwarf_2_Spritelist_67: 698965594263125322
+      Dwarf_2_Spritelist_7: 1991862203122420472
+      Dwarf_2_Spritelist_8: -6238414798059003743
+      Dwarf_2_Spritelist_9: -1647082386404015303
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

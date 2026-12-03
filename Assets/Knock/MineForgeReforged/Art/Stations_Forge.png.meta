@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: 0a945e00a945a53df49c95bd6d7cf357
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 21300000
+    second: Bellows_00
+  - first:
+      213: 21300002
+    second: Bellows_01
+  - first:
+      213: 21300004
+    second: Bellows_02
+  - first:
+      213: 21300006
+    second: Bellows_03
+  - first:
+      213: 21300008
+    second: QuenchBarrel_00
+  - first:
+      213: 21300010
+    second: QuenchBarrel_01
+  - first:
+      213: 21300012
+    second: QuenchBarrel_02
+  - first:
+      213: 21300014
+    second: QuenchBarrel_03
+  - first:
+      213: 21300016
+    second: Grindstone_00
+  - first:
+      213: 21300018
+    second: Grindstone_01
+  - first:
+      213: 21300020
+    second: Grindstone_02
+  - first:
+      213: 21300022
+    second: Grindstone_03
+  - first:
+      213: 21300024
+    second: CastingStation_00
+  - first:
+      213: 21300026
+    second: CastingStation_01
+  - first:
+      213: 21300028
+    second: CastingStation_02
+  - first:
+      213: 21300030
+    second: CastingStation_03
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 100
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 128
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bellows_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 784
+        width: 400
+        height: 240
+      alignment: 9
+      pivot: {x: 0.52, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e74d10a23677be74392b704f77fb94d8
+      internalID: 21300000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bellows_01
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 784
+        width: 390
+        height: 240
+      alignment: 9
+      pivot: {x: 0.52, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 195e88b56964898a6b0af19a07dab836
+      internalID: 21300002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bellows_02
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 784
+        width: 390
+        height: 240
+      alignment: 9
+      pivot: {x: 0.52, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea28ddd403dd84199c562c996baf4bf2
+      internalID: 21300004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bellows_03
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 784
+        width: 356
+        height: 240
+      alignment: 9
+      pivot: {x: 0.52, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 92e56f962944afcd24f18ef04b46655e
+      internalID: 21300006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuenchBarrel_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 484
+        width: 400
+        height: 300
+      alignment: 9
+      pivot: {x: 0.52, y: 0.03}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2fda3bcfc514c47eb4c1263effeea28
+      internalID: 21300008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuenchBarrel_01
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 484
+        width: 390
+        height: 300
+      alignment: 9
+      pivot: {x: 0.52, y: 0.03}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5fc502d31eed2ecd924ed336fc89a711
+      internalID: 21300010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuenchBarrel_02
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 484
+        width: 390
+        height: 300
+      alignment: 9
+      pivot: {x: 0.52, y: 0.03}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f567790d436b9e8d09c9745ae5e5d360
+      internalID: 21300012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: QuenchBarrel_03
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 484
+        width: 356
+        height: 300
+      alignment: 9
+      pivot: {x: 0.52, y: 0.03}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e54f122cd4e607346ccc642ed348451f
+      internalID: 21300014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grindstone_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 254
+        width: 400
+        height: 230
+      alignment: 9
+      pivot: {x: 0.52, y: 0.03}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6a0c7cf54be4ea1710d9c9baa2b2773
+      internalID: 21300016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grindstone_01
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 254
+        width: 390
+        height: 230
+      alignment: 9
+      pivot: {x: 0.52, y: 0.03}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: edb40b364cff79df39dca49557c3141d
+      internalID: 21300018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grindstone_02
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 254
+        width: 390
+        height: 230
+      alignment: 9
+      pivot: {x: 0.52, y: 0.03}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a24ba19ec2cb126705fc080dfed65673
+      internalID: 21300020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Grindstone_03
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 254
+        width: 356
+        height: 230
+      alignment: 9
+      pivot: {x: 0.52, y: 0.03}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5e7ff5a417763c6ff3bdb5736c9692d
+      internalID: 21300022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastingStation_00
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 400
+        height: 254
+      alignment: 9
+      pivot: {x: 0.52, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d0261dca10cf3aa8c524f48cd6e7fcb8
+      internalID: 21300024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastingStation_01
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 0
+        width: 390
+        height: 254
+      alignment: 9
+      pivot: {x: 0.52, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0548047665ca0def4a57e7c5bca05db3
+      internalID: 21300026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastingStation_02
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 0
+        width: 390
+        height: 254
+      alignment: 9
+      pivot: {x: 0.52, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b0cb642b324475f376310801e6cf3b9
+      internalID: 21300028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CastingStation_03
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 0
+        width: 356
+        height: 254
+      alignment: 9
+      pivot: {x: 0.52, y: 0.08}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f3e2e0dd0f0295f9403d67cbc47012e2
+      internalID: 21300030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: ab3faab0c221b247561a2b9372d373d3
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Bellows_00: 21300000
+      Bellows_01: 21300002
+      Bellows_02: 21300004
+      Bellows_03: 21300006
+      QuenchBarrel_00: 21300008
+      QuenchBarrel_01: 21300010
+      QuenchBarrel_02: 21300012
+      QuenchBarrel_03: 21300014
+      Grindstone_00: 21300016
+      Grindstone_01: 21300018
+      Grindstone_02: 21300020
+      Grindstone_03: 21300022
+      CastingStation_00: 21300024
+      CastingStation_01: 21300026
+      CastingStation_02: 21300028
+      CastingStation_03: 21300030
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: AI-assisted artwork; see Documentation/AI_DISCLOSURE.txt
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 421690
+  packageName: Mine to Forge - Reforged Pixel Kit
+  packageVersion: 2.0.0
+  assetPath: Assets/Knock/MineForgeReforged/Art/Stations_Forge.png
+  uploadId: 1034776

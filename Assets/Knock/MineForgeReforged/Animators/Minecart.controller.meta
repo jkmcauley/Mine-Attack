@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e2b37871b9405f1c92c2f0d0bf87a481
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 421690
+  packageName: Mine to Forge - Reforged Pixel Kit
+  packageVersion: 2.0.0
+  assetPath: Assets/Knock/MineForgeReforged/Animators/Minecart.controller
+  uploadId: 1034776

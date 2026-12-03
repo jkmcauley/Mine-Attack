@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: bac3ae6445b526a109db94fcba6702d6
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 9100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 421690
+  packageName: Mine to Forge - Reforged Pixel Kit
+  packageVersion: 2.0.0
+  assetPath: Assets/Knock/MineForgeReforged/Animators/Anvil.controller
+  uploadId: 1034776

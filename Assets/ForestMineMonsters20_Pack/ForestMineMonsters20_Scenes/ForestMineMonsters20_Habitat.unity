@@ -1,0 +1,1438 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &100
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 101}
+  - component: {fileID: 102}
+  m_Layer: 0
+  m_Name: Main Camera
+  m_TagString: MainCamera
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &101
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: -10}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!20 &102
+Camera:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 100}
+  m_Enabled: 1
+  serializedVersion: 2
+  m_ClearFlags: 2
+  m_BackGroundColor: {r: 0.043, g: 0.106, b: 0.157, a: 1}
+  m_projectionMatrixMode: 1
+  m_GateFitMode: 2
+  m_FOVAxisMode: 0
+  m_Iso: 200
+  m_ShutterSpeed: 0.005
+  m_Aperture: 16
+  m_FocusDistance: 10
+  m_FocalLength: 50
+  m_BladeCount: 5
+  m_Curvature: {x: 2, y: 11}
+  m_BarrelClipping: 0.25
+  m_Anamorphism: 0
+  m_SensorSize: {x: 36, y: 24}
+  m_LensShift: {x: 0, y: 0}
+  m_NormalizedViewPortRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1
+    height: 1
+  near clip plane: 0.3
+  far clip plane: 1000
+  field of view: 60
+  orthographic: 1
+  orthographic size: 3.7
+  m_Depth: -1
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingPath: -1
+  m_TargetTexture: {fileID: 0}
+  m_TargetDisplay: 0
+  m_TargetEye: 3
+  m_HDR: 0
+  m_AllowMSAA: 0
+  m_AllowDynamicResolution: 0
+  m_ForceIntoRT: 0
+  m_OcclusionCulling: 0
+  m_StereoConvergence: 10
+  m_StereoSeparation: 0.022
+--- !u!1 &500
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 501}
+  - component: {fileID: 502}
+  m_Layer: 0
+  m_Name: ForestMineMonsters20_Habitat
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &501
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 500}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 500}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d4162fe360165f32bd23f5dab09ba8cf, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  gallery: 0
+  background: {fileID: 21300000, guid: 65b49880ec4f5806b9a3c381cd843768, type: 3}
+  paused: 0
+  playbackSpeed: 1
+  labels: 0
+  encounters: 1
+  species:
+  - id: GoblinMiner
+    displayName: Goblin Miner
+    zone: 0
+    size: 1.422
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: fc31b361fdef5bf888d7091e379da246, type: 3}
+      - {fileID: 21300000, guid: b51a083bf33b5a968e0c481646dd319d, type: 3}
+      - {fileID: 21300000, guid: ff8fa0b7d5fd50a48222371602d4f58d, type: 3}
+      - {fileID: 21300000, guid: 9e9522375f6b5172ab276cc5059cbb14, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 6d23dc5c903056b8bd39778ce266e809, type: 3}
+      - {fileID: 21300000, guid: 184ab0fbecd6520da72688b27e3832a1, type: 3}
+      - {fileID: 21300000, guid: d03669271648537c8e8c4637b8d675b5, type: 3}
+      - {fileID: 21300000, guid: 317972b7ebd65208ad176d8c6b9eb69c, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 4d3fc4e2c65f5414869ac51e8bb47f49, type: 3}
+      - {fileID: 21300000, guid: 94a99c07d790576eb0c71885715d6a81, type: 3}
+      - {fileID: 21300000, guid: 04f7bfd729a2577594ccb7b9c8e1b196, type: 3}
+      - {fileID: 21300000, guid: ad98b30c6e5b5e8fab2275d2b402ad6a, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 76b7736343bc52f28974f65a9e8352c8, type: 3}
+      - {fileID: 21300000, guid: a42d0bb5bc7c5bff957db9d4111f5c43, type: 3}
+      - {fileID: 21300000, guid: 5d3576c81e5750ffa29fd0dc574fb0ad, type: 3}
+      - {fileID: 21300000, guid: 74df528daf5e5a8eb195061faaa56a90, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 193041ffddcd591aa276d5ab73b9c706, type: 3}
+      - {fileID: 21300000, guid: 0cd564940c10509a970be2dff345d23b, type: 3}
+      - {fileID: 21300000, guid: d5bceaa4f64b5bcc81187cbf27eb3464, type: 3}
+      - {fileID: 21300000, guid: 1d858d7e39865e0e896bd51a9850389f, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: SkeletonMiner
+    displayName: Skeleton Miner
+    zone: 0
+    size: 1.796
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 55d5798bfe525d5ba6a52e825b1270a6, type: 3}
+      - {fileID: 21300000, guid: b8f35e5726d7595c9bef77d4bfd87343, type: 3}
+      - {fileID: 21300000, guid: 2be2aff4e4125be6ab262e0b95d495e2, type: 3}
+      - {fileID: 21300000, guid: 12ae91d6962e529a9c789abb8ea62f37, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: f055b8fb984f5cdc97a2d8018668dbca, type: 3}
+      - {fileID: 21300000, guid: d0125ec7f7de592688d79db8ebf1edc4, type: 3}
+      - {fileID: 21300000, guid: b7769535847259c99e581996828e5ade, type: 3}
+      - {fileID: 21300000, guid: 2a62857b01855e9bbedb9b8ccf44b325, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 8e91713a09d35e9b8e48a9c20642804a, type: 3}
+      - {fileID: 21300000, guid: c754347f5d54571682b9bcb32e318d01, type: 3}
+      - {fileID: 21300000, guid: b700e709c27357c9ad547c302b010190, type: 3}
+      - {fileID: 21300000, guid: e48c3cfa5a18592891ff0f4614899038, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 189598f62eac5f46888740587ca2f732, type: 3}
+      - {fileID: 21300000, guid: 5d890f668792513e88f0dee3e280ec24, type: 3}
+      - {fileID: 21300000, guid: 847540e67c155989a16555b3d216d9af, type: 3}
+      - {fileID: 21300000, guid: 7e1967ebe53e5993bc6ccd7af0b639ff, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: c81bc6e4147753baabc58d88f8fd4ca7, type: 3}
+      - {fileID: 21300000, guid: 86ded3f939c85366a6924d636f592489, type: 3}
+      - {fileID: 21300000, guid: 32a1eee5207a5f5996d1bedad2918e07, type: 3}
+      - {fileID: 21300000, guid: 8cb67619f9785617be0dd3d0e956726c, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: OreSlime
+    displayName: Ore Slime
+    zone: 0
+    size: 2.166
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 7aa8061d615d52ca9c88fbfd0d1392ed, type: 3}
+      - {fileID: 21300000, guid: 56c4a5222f0d5febaf2877337b333e6c, type: 3}
+      - {fileID: 21300000, guid: db0e277045c9563983a291bd7950bdc0, type: 3}
+      - {fileID: 21300000, guid: 4aef816c4c7e5aeb8387f1b111292f45, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 1581e61870e85eb882718912a3bd34d6, type: 3}
+      - {fileID: 21300000, guid: 3d5c343fc4645d51a2b7246cf28aa74f, type: 3}
+      - {fileID: 21300000, guid: fc13b9b197f0575a96e0804156503422, type: 3}
+      - {fileID: 21300000, guid: 808ba6182d335f538e5818dc74994571, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 8cbd28ed6d145abe8a168263be7c2857, type: 3}
+      - {fileID: 21300000, guid: 8b2b9e95df8a598b877f59bde806a9e5, type: 3}
+      - {fileID: 21300000, guid: 6dbed1141052513185a6125eab75b6b3, type: 3}
+      - {fileID: 21300000, guid: 4d1d187ecdad55b6b1d706a21719fb7c, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: b0230b17e7cd5f2491a58dc3292b5254, type: 3}
+      - {fileID: 21300000, guid: 4a9e94ec9739527b94cb5967b3f0846e, type: 3}
+      - {fileID: 21300000, guid: 4a1dea73811152d4a416fb0870885f2a, type: 3}
+      - {fileID: 21300000, guid: de66121637585ed78f927bba68226371, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 81e402dcb7aa524bbdfa494e41eaa075, type: 3}
+      - {fileID: 21300000, guid: a36bdee0a008582382e5cc450ce2a282, type: 3}
+      - {fileID: 21300000, guid: 9c497e1187af57729fe38831ed5c7fe9, type: 3}
+      - {fileID: 21300000, guid: efc7376f4d275b198b0443aa693fb628, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: SporeMushroom
+    displayName: Spore Mushroom
+    zone: 1
+    size: 1.552
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: eefa32d66cd85c898fe96cd9eed58a4c, type: 3}
+      - {fileID: 21300000, guid: 37d0a51ff4ae5bdeba47e350855119ca, type: 3}
+      - {fileID: 21300000, guid: 1e3778b7008c54e79be01c61e5365409, type: 3}
+      - {fileID: 21300000, guid: 5d24aee076d254ad9bcad8725e14a6b9, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: a5a6d1c2071758b6b522739664a5ac59, type: 3}
+      - {fileID: 21300000, guid: 534ed3b90c88544990e5753959319a6d, type: 3}
+      - {fileID: 21300000, guid: 72a02408da035e3993f052605cfbb605, type: 3}
+      - {fileID: 21300000, guid: 56235d188fcc551591063c477a7481df, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 46fca12617455b229431d356b930f48c, type: 3}
+      - {fileID: 21300000, guid: 14136ad2e9475f57b515bee78d5c2755, type: 3}
+      - {fileID: 21300000, guid: f029714b23e15f19ae1872913dcc28d2, type: 3}
+      - {fileID: 21300000, guid: 09e85cf6a4a854a79580b1ce54261d00, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 21876401ebdf52fbb8717d7efc3bb4ae, type: 3}
+      - {fileID: 21300000, guid: 4b918995c3a656619cdc9650ab20953b, type: 3}
+      - {fileID: 21300000, guid: ec87b1965453556bbb0a2e06c6c5f19f, type: 3}
+      - {fileID: 21300000, guid: 0646198fa4d05bb6bbc0a4dfa6c63eab, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 8b2ba896884e53ce87b5f70594004e91, type: 3}
+      - {fileID: 21300000, guid: 12d5ce80d58354e1b35415e281d3b474, type: 3}
+      - {fileID: 21300000, guid: b93da8e1d25152ca9e3304b5e59de778, type: 3}
+      - {fileID: 21300000, guid: 763263c661d952ba8fde996b79d4a215, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: CaveBat
+    displayName: Cave Bat
+    zone: 0
+    size: 1.696
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 5a04213f3c2c598f813d89334c2266bb, type: 3}
+      - {fileID: 21300000, guid: f113133bafef58c48c580b49b3dc96b3, type: 3}
+      - {fileID: 21300000, guid: 13d93e2e23875753bcbcedb880a253a6, type: 3}
+      - {fileID: 21300000, guid: daf70318de795231b68c9b89beb6e0b5, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: b13916d6d41c5fc0b9158e30e2af100b, type: 3}
+      - {fileID: 21300000, guid: d9d55606b4d4594d9281b0a69156963a, type: 3}
+      - {fileID: 21300000, guid: 9f30204e888e5690adb8bb06812bf6a3, type: 3}
+      - {fileID: 21300000, guid: eacd9f9c21ed5d5cb2bc70009efd48fe, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: ec5458a0e56d54699da69730169106bf, type: 3}
+      - {fileID: 21300000, guid: 8d0b4bb2b94d59ddb04c995537d2c846, type: 3}
+      - {fileID: 21300000, guid: 4345d0a89ef3529bafe66f658483f145, type: 3}
+      - {fileID: 21300000, guid: a56e35def45458edb850c83558f4ba49, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 6e4f66760be95dd98ffede9a72804016, type: 3}
+      - {fileID: 21300000, guid: 2fea64d2bd1a5d23b3dc4a9744be86f2, type: 3}
+      - {fileID: 21300000, guid: 6a41be0e105052deb38089a6065fd92e, type: 3}
+      - {fileID: 21300000, guid: 703ef462927152e4a733e5dc13570005, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 24960bbc32bb5f47b1a1474490a6c008, type: 3}
+      - {fileID: 21300000, guid: 342d4a43587f5b228eb54b076a15450e, type: 3}
+      - {fileID: 21300000, guid: 7fdcbf46c63f5af28523d72ba6e69030, type: 3}
+      - {fileID: 21300000, guid: d1ac2d54c8f25c39bb8d2758110146f2, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: CrystalSpider
+    displayName: Crystal Spider
+    zone: 2
+    size: 1.805
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: e205c9886c5c5fa193fb09e01c7e02b9, type: 3}
+      - {fileID: 21300000, guid: e90beba31f225fe68a360b5b28398c69, type: 3}
+      - {fileID: 21300000, guid: 35757f63bda65308bb88266c91e55e84, type: 3}
+      - {fileID: 21300000, guid: 2e0e9ea4a97055de8185c932df18f103, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: c2ddddd27ad2589d877a18b815c36077, type: 3}
+      - {fileID: 21300000, guid: d3c5aac6970959a3973c91142ce0ed3e, type: 3}
+      - {fileID: 21300000, guid: 5b9edd87cb3657e2aa7d38ec060a3a09, type: 3}
+      - {fileID: 21300000, guid: 317864154df35775a5d51799fd191da2, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 924d7afdafc657d3b41f22ea0468b0ca, type: 3}
+      - {fileID: 21300000, guid: ceade6b316b65fdeb492eacf8a851be9, type: 3}
+      - {fileID: 21300000, guid: ebb685ba8f805addb209e10d0d60f786, type: 3}
+      - {fileID: 21300000, guid: e9bab355e70c59338fbaae4226dae620, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: f8fe03e8716a5c5aa19f484fb5a13cc9, type: 3}
+      - {fileID: 21300000, guid: 0c2213345cb9508a960eae32943a0c4b, type: 3}
+      - {fileID: 21300000, guid: 25a2de9d8c365c6890a3ad1532f6f0ca, type: 3}
+      - {fileID: 21300000, guid: c699555f149d5139a1a5b6c2fc3a5390, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 1532aedac0de5220bc36bc8c88670e08, type: 3}
+      - {fileID: 21300000, guid: 9ec446abc03b5ac7ae061ad842d99290, type: 3}
+      - {fileID: 21300000, guid: 1fffc45882475a60a241e22db93aa967, type: 3}
+      - {fileID: 21300000, guid: 10b421bd56d05ce18d2c9454002a1bb9, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: ArmoredBeetle
+    displayName: Armored Beetle
+    zone: 0
+    size: 1.829
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: e8f51e6c082a5afb825ff144051af78f, type: 3}
+      - {fileID: 21300000, guid: 6a80710831aa5c5f8b53a51f32b0a2fa, type: 3}
+      - {fileID: 21300000, guid: 41754b22a26e5300b6f923c54252414f, type: 3}
+      - {fileID: 21300000, guid: 0017f78df96a5389a3e22691a2139fca, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 3876189667d555de98e694f790278dcb, type: 3}
+      - {fileID: 21300000, guid: ff2691117870571da2baaad1d8fc8166, type: 3}
+      - {fileID: 21300000, guid: 1d4ac9e7647c58ef82830916e133152b, type: 3}
+      - {fileID: 21300000, guid: 22ec92e1a8045511ba7f926027858201, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 03009aa35bb853558b0568a7ed5cd6f2, type: 3}
+      - {fileID: 21300000, guid: c4c77fb5d13d5d1ab5ff2ef947295ad6, type: 3}
+      - {fileID: 21300000, guid: b1e7c79c80115ad39524b727cc4774d1, type: 3}
+      - {fileID: 21300000, guid: ce94aad8a4b9521d9bd724d6fe5752c0, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: d6936017e8835e368714722145f50f14, type: 3}
+      - {fileID: 21300000, guid: 9f23f84f748c574ebe26f3b4e00ababd, type: 3}
+      - {fileID: 21300000, guid: 90400b32c6d150739a5fc3e47a058948, type: 3}
+      - {fileID: 21300000, guid: d02cc095e9e953f79e4f635a7254e075, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: e35f306fb6115167828b6e76529aea22, type: 3}
+      - {fileID: 21300000, guid: 6357d834018752f4a3356c47edf37e1c, type: 3}
+      - {fileID: 21300000, guid: 5684d1986f7c5d6499adc3b94c91a60c, type: 3}
+      - {fileID: 21300000, guid: 5859a7526435595a9bf7fd61ba38d92d, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: ThornWolf
+    displayName: Thorn Wolf
+    zone: 1
+    size: 1.514
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: c3400ef1f07653dfad5c6161349303eb, type: 3}
+      - {fileID: 21300000, guid: f82125df8fe3504785bc738f90ea55c2, type: 3}
+      - {fileID: 21300000, guid: aea6bad932ee5de385b3b88ca3c05812, type: 3}
+      - {fileID: 21300000, guid: bcddb21f48d85c13a7a6a113427f0bfe, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: e1e00d90d72755eb886d222adbc8db0f, type: 3}
+      - {fileID: 21300000, guid: e3965cf561b553ad8dbd48395973d00a, type: 3}
+      - {fileID: 21300000, guid: 2806dcccf5665e9fafc354e2c63362df, type: 3}
+      - {fileID: 21300000, guid: bbdedb25ab8859d48d34112530c008ab, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 0eeb7b01c48553dfa15ecc0d45462d9a, type: 3}
+      - {fileID: 21300000, guid: 844a6dcbc9c257e0a24bfd18a363b6c9, type: 3}
+      - {fileID: 21300000, guid: 203be896083a5f20a1c5a686c4b5f400, type: 3}
+      - {fileID: 21300000, guid: 810579b6bc0b598f9675cdc59e4dba60, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 98e5069592a25a52ae19951fbe04cacc, type: 3}
+      - {fileID: 21300000, guid: b5a44260719851bab4bd0f1e76ea973b, type: 3}
+      - {fileID: 21300000, guid: b69c6294e6a650528115b46afdc23167, type: 3}
+      - {fileID: 21300000, guid: 4e2591a4e3b654d0a3eec371727b3a32, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 07991e94f5a550f09962020aae0cea3e, type: 3}
+      - {fileID: 21300000, guid: a28e041b648752468d21bbc6930b8bce, type: 3}
+      - {fileID: 21300000, guid: 6b51dc67bb9f53bfa2968c01387909e7, type: 3}
+      - {fileID: 21300000, guid: 32b4bf7a686954c4b041c56d083b0533, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: TuskBoar
+    displayName: Tusk Boar
+    zone: 1
+    size: 1.637
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: cfb018c6bddd5fe4a09d443ffc801fbf, type: 3}
+      - {fileID: 21300000, guid: e4074178e2e85d02bcebcb977be4261f, type: 3}
+      - {fileID: 21300000, guid: 9b3e81dfb7565d38b6d6f753be5308d8, type: 3}
+      - {fileID: 21300000, guid: 2a8be9dcb35455788437f5753334e8e0, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 1de5713b8d7d5171ba598216eadae994, type: 3}
+      - {fileID: 21300000, guid: e742b197120b5e31a98c8141cf42be3e, type: 3}
+      - {fileID: 21300000, guid: ee388d9a5c1b59c9b84962511c637ee5, type: 3}
+      - {fileID: 21300000, guid: 1a4e1250abbd52debd18fd2686fde533, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 6d9064611c2a59f6b0e05cb565fe9912, type: 3}
+      - {fileID: 21300000, guid: 1953ade449e85b48bfd757894204546a, type: 3}
+      - {fileID: 21300000, guid: bbf04e2f8d0156d29cea05e6dac636b7, type: 3}
+      - {fileID: 21300000, guid: db16620b302559c5889e8c6bdbced3c1, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 1c132319bc505614b2b456b1e8f05444, type: 3}
+      - {fileID: 21300000, guid: 5b1aa94161315eca8cba2556d4c682d3, type: 3}
+      - {fileID: 21300000, guid: e09807b65cda5eb2beffbb492a804f9f, type: 3}
+      - {fileID: 21300000, guid: 4bcae6cf8ab15afe9caafe4ba198bf3f, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: c0e6666ce14857f580f01b293cb03a0b, type: 3}
+      - {fileID: 21300000, guid: 492712d3ed7a5c4fb528929a4f6c2576, type: 3}
+      - {fileID: 21300000, guid: 50b2a07835c9523795489511a25772d0, type: 3}
+      - {fileID: 21300000, guid: 4e38725fee695c5ba0fcf1ec83388c54, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: RootCrawler
+    displayName: Root Crawler
+    zone: 1
+    size: 1.932
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 4ef3267765655108869a0d135ddfb646, type: 3}
+      - {fileID: 21300000, guid: 0eda419b7d33525ab949a7ea12b5f697, type: 3}
+      - {fileID: 21300000, guid: 238c590d7e115069898030786be201fe, type: 3}
+      - {fileID: 21300000, guid: 9df08b811d84564384684e7efc582c0a, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 9351f77bc2ec56b2861527bec7d8fb21, type: 3}
+      - {fileID: 21300000, guid: 423249a84e135ee0a921d4c11fdfc89a, type: 3}
+      - {fileID: 21300000, guid: 64cc96ffcc515a83adf6e63e7b7db1fd, type: 3}
+      - {fileID: 21300000, guid: 7aea08dedd5651b1a1ea561af71908e6, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: c6d751f8d14a556b95d37a739e45e6f3, type: 3}
+      - {fileID: 21300000, guid: 0e8681c2dfeb5e09a9431f27aa9c6b0d, type: 3}
+      - {fileID: 21300000, guid: fc97412ecdf551a6bc8a5e9befcfcd23, type: 3}
+      - {fileID: 21300000, guid: 31eef88be05c5c73a1f2025eb408cb62, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 3fe47739ebb453e88dbf2c4cb31a71d6, type: 3}
+      - {fileID: 21300000, guid: c6c70021cb0d5e329631b1606de1bb57, type: 3}
+      - {fileID: 21300000, guid: 92c4b9f0506254f7baa4c67f680ad789, type: 3}
+      - {fileID: 21300000, guid: 7b8e131861f95f07b000b77a1994e951, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 6d65a0d57dfd5520b012bd0bd662fcb8, type: 3}
+      - {fileID: 21300000, guid: bbfdf05ce4fa531fbaa65f9063184c9c, type: 3}
+      - {fileID: 21300000, guid: a0f518ed904f5d7997ed9cd158ef5065, type: 3}
+      - {fileID: 21300000, guid: 62cc84ff9f9559d3a951b852db09e493, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: CartMimic
+    displayName: Cart Mimic
+    zone: 0
+    size: 2.308
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 5a65fb6ad9815cc28f4ecb04bd542292, type: 3}
+      - {fileID: 21300000, guid: 07a7be969f5b5dbbb31ae402b5eee1da, type: 3}
+      - {fileID: 21300000, guid: defe897652b55086ad03910c070d4f1e, type: 3}
+      - {fileID: 21300000, guid: 4fcbf727107b5e9a88d60d42c306072f, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 5744ae314d755f709e9b6e8a28974b7f, type: 3}
+      - {fileID: 21300000, guid: b083c9ae4c355cc1beef26cc4c752a3d, type: 3}
+      - {fileID: 21300000, guid: dbae77d3c3175808bd7e5a67b54069e2, type: 3}
+      - {fileID: 21300000, guid: 257fa7256adc51b8b344895dfec694ee, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 501124f7c9e25302b9308280be606ed6, type: 3}
+      - {fileID: 21300000, guid: 0e0f2ed6ae875a7a8f1b72ec955feb5a, type: 3}
+      - {fileID: 21300000, guid: 89d89dd365f55445a0d3a316962711d9, type: 3}
+      - {fileID: 21300000, guid: b4e2428aaddc515697eb0149e3b49edc, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: cf6dac5ee26a536da527edb7ef2fbd95, type: 3}
+      - {fileID: 21300000, guid: ecc8b7c6a0425e2182cafade9987d94d, type: 3}
+      - {fileID: 21300000, guid: 2dd5b3b21f0e5e20aca7e4e21e221926, type: 3}
+      - {fileID: 21300000, guid: 3d85a38cab9f5a92a556f2d2ad7f50c4, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 02e732e6c79f5c07a445caeedac58553, type: 3}
+      - {fileID: 21300000, guid: 03a4110e3f865c21a772d947e2963038, type: 3}
+      - {fileID: 21300000, guid: ad8ef6c49ce45425b760ebc9578361a5, type: 3}
+      - {fileID: 21300000, guid: 96db7fe999065b39af6e68609e230f4a, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: OreCrab
+    displayName: Ore Crab
+    zone: 2
+    size: 1.76
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 51ee74f450065658b69e6437624987ec, type: 3}
+      - {fileID: 21300000, guid: 05e3cca51f5b58bcbc2a0f8c5ccc5c5d, type: 3}
+      - {fileID: 21300000, guid: db842d245ec65cb2b001085a2ada3128, type: 3}
+      - {fileID: 21300000, guid: 346dda4d668f543d812103af1b93416e, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 6924eb482ea25445a4e919cbdccf040c, type: 3}
+      - {fileID: 21300000, guid: 968ac90e156d5d318cc9330f32df7644, type: 3}
+      - {fileID: 21300000, guid: 6a778257343853d796c08313a3d7d1f2, type: 3}
+      - {fileID: 21300000, guid: 4c11a7d56f8a57a78be9b82878f479c9, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: f45d146a115c52969c747554a10f5c7b, type: 3}
+      - {fileID: 21300000, guid: 4944e2d3f6b557eb9cb216f6b98da2a3, type: 3}
+      - {fileID: 21300000, guid: 3b88c6cb6eb55641b91a2eb98578ad09, type: 3}
+      - {fileID: 21300000, guid: 3e0e1ded813b518fa9889a68e14213f1, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: d41c46e84e3d5965864a756cce77c89c, type: 3}
+      - {fileID: 21300000, guid: cee3176931615faa8a7db26320a091a8, type: 3}
+      - {fileID: 21300000, guid: 752f9a6b5f7d5601b6ba4f2c4043303e, type: 3}
+      - {fileID: 21300000, guid: 6190d8f2e9cc56c383f8ecab890752b4, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: eed06579ddf15aeca7687da4540d1ca2, type: 3}
+      - {fileID: 21300000, guid: 2a20efce803b505c832bca2dd73660c5, type: 3}
+      - {fileID: 21300000, guid: 4182089238ad5ee4a5eea6755a6b7e9b, type: 3}
+      - {fileID: 21300000, guid: 09b5626dbe8d50fbbc1909f5419eca68, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: LanternWraith
+    displayName: Lantern Wraith
+    zone: 0
+    size: 1.463
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: c0f89f33617950518e3bcbb79a06e9ef, type: 3}
+      - {fileID: 21300000, guid: 4c3274a5b28e55f0b571c2ea1c03ea16, type: 3}
+      - {fileID: 21300000, guid: 84595f1a65645d14a70e50da91b16f70, type: 3}
+      - {fileID: 21300000, guid: 10430fe1b249513292fc0e22b39be993, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: b5a86a6c52285672b475e6e60f60b9a6, type: 3}
+      - {fileID: 21300000, guid: 51c9d0f511225e2fba7f8914af1091fe, type: 3}
+      - {fileID: 21300000, guid: df47302a896f50aaab73a926bbacf8a2, type: 3}
+      - {fileID: 21300000, guid: 7beec721f8255d3f89029cf1e76df35b, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 690706c29cba554286bc533d5f5aac45, type: 3}
+      - {fileID: 21300000, guid: 759c87594d0e5c88b5e2a63bdb751f1a, type: 3}
+      - {fileID: 21300000, guid: d26b4a43b8ef559aab272d9cab171cec, type: 3}
+      - {fileID: 21300000, guid: 5b09bb48649d57e287a73b249333d008, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 1695d1771f265ad2ba8e74d2de1939f9, type: 3}
+      - {fileID: 21300000, guid: 500cd893ecd05ace9c5fbe5273a7e1ed, type: 3}
+      - {fileID: 21300000, guid: 4e0c07f4d08a50219effd6010a47ee8b, type: 3}
+      - {fileID: 21300000, guid: 331be15920cd5ed999f9a987edb5c30a, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: b5a03741743d539ca702eac4be355f92, type: 3}
+      - {fileID: 21300000, guid: 424bd48a76fd542fb34881dde3ed4725, type: 3}
+      - {fileID: 21300000, guid: 0cbb0d2e4115575691b4bcd18ba4cf06, type: 3}
+      - {fileID: 21300000, guid: 85ebb234527e54e49f412db7fce81578, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: RockImp
+    displayName: Rock Imp
+    zone: 2
+    size: 1.506
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 0c61ca2e854258efbd5d670382898aec, type: 3}
+      - {fileID: 21300000, guid: ac0709d8b8845bcbb555116a97fe03b3, type: 3}
+      - {fileID: 21300000, guid: 4247a512b9815112bb6c3febd5cce9c8, type: 3}
+      - {fileID: 21300000, guid: 5a6c3083bf265941a63d9e03de6979d7, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: d24739ecc2b9514992f194c545b04d87, type: 3}
+      - {fileID: 21300000, guid: d720c5450a865aa1b05d5c11fd1e8b73, type: 3}
+      - {fileID: 21300000, guid: 0af4553e4fd25bf098683327c0f15912, type: 3}
+      - {fileID: 21300000, guid: 571b6a4da75054c3b14a7dba92ce9f3a, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: b85cd0d0a2945d7b8275703408abc28e, type: 3}
+      - {fileID: 21300000, guid: 733dcf57a7165d7c990beeb36e7b43e9, type: 3}
+      - {fileID: 21300000, guid: ff46b25b509758e193ba77c3284c026f, type: 3}
+      - {fileID: 21300000, guid: 8abbf62da6c056cdb665a004b85de62b, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: c2d46054439c5b24a07ebd9a000c5604, type: 3}
+      - {fileID: 21300000, guid: 1bd27de5be3657f296e6445b69683f46, type: 3}
+      - {fileID: 21300000, guid: f7930e1d48b05bbe89f9f12ffffea6d3, type: 3}
+      - {fileID: 21300000, guid: 6a721cb5d7a358e69dca4b000bd9724a, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: e2a66dca91c0541fb4ea3dc2d3f5afae, type: 3}
+      - {fileID: 21300000, guid: dd41a6faed855ba9a4755ce0d6979099, type: 3}
+      - {fileID: 21300000, guid: d680809faf83589bb9ce019c3e1b3ab7, type: 3}
+      - {fileID: 21300000, guid: 0fb584e233b357e58b885d62ac2d6ef2, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: PoisonMoth
+    displayName: Poison Moth
+    zone: 1
+    size: 2.166
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 586b37b9982c5dcfb21db6a37ea3c57a, type: 3}
+      - {fileID: 21300000, guid: 379d1ed2f5375d95858fa7bb6cc651ed, type: 3}
+      - {fileID: 21300000, guid: 5dcc0c74bb1852dcb62584703cf57b89, type: 3}
+      - {fileID: 21300000, guid: e6d48be1ed5e5da9963f861db5eff923, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 2c9b7372d8ba591181df12d16e5f4aba, type: 3}
+      - {fileID: 21300000, guid: 6ce7f1e9a7a75cbe915aee0aa0353204, type: 3}
+      - {fileID: 21300000, guid: c8da6b80783c5f148fe948b384e67992, type: 3}
+      - {fileID: 21300000, guid: de8c34a285c250a683ba8480a2558809, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 9980d6b3659d567a879e561bf9e45f73, type: 3}
+      - {fileID: 21300000, guid: 8ca36f5099c9567393c4ac22a1d790d8, type: 3}
+      - {fileID: 21300000, guid: 91f5b6debbe1599da7fced7c5202dd62, type: 3}
+      - {fileID: 21300000, guid: 2f4ba848aa115e0a967e42598f9fad80, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 49156a45905152ea8459726ab6e6871a, type: 3}
+      - {fileID: 21300000, guid: 0c6f34f65733582bb79aa5f9c8a4b4e5, type: 3}
+      - {fileID: 21300000, guid: dd617176c1b959989eab7bf8f3d5dcc0, type: 3}
+      - {fileID: 21300000, guid: 2064c6b3eb4952d596dd072f1b686394, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 501d152926305dff9569d57b759b1904, type: 3}
+      - {fileID: 21300000, guid: 78d6cedda0d25fedbe1538afe912ec15, type: 3}
+      - {fileID: 21300000, guid: 53c547291733545cac38f0f383eaff88, type: 3}
+      - {fileID: 21300000, guid: c01d07ba6cf359d2a44cc144fb1b871b, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: BurrowWorm
+    displayName: Burrow Worm
+    zone: 0
+    size: 1.564
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: a671c45f3a4c5296ab0090af3725a4b5, type: 3}
+      - {fileID: 21300000, guid: 8cbfafa1033a5f65b292cdc78349181f, type: 3}
+      - {fileID: 21300000, guid: 2beaa10a2fca5f06820e5771ba231c42, type: 3}
+      - {fileID: 21300000, guid: 47f72454854f5f508d6a202815078037, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: bd3bfb6767ad5326abbe5d062a430ea6, type: 3}
+      - {fileID: 21300000, guid: ba6f6356a1675f8cbdcc9d4bd9ce6166, type: 3}
+      - {fileID: 21300000, guid: 13d974998a0553f998b5e45458c7b11f, type: 3}
+      - {fileID: 21300000, guid: a5575169850f549aaaa3bf583648f1cf, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: dea0cda6d433516c8d3bae2e3b08bd3e, type: 3}
+      - {fileID: 21300000, guid: f9cebd80bba75134ae18bdd391348e74, type: 3}
+      - {fileID: 21300000, guid: 819a8700dd185e6292b7117bbafc6a0b, type: 3}
+      - {fileID: 21300000, guid: 9b585207365954958343b2508f12de48, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 8c9cb92bec2d5ad2b9c6a213d531f40b, type: 3}
+      - {fileID: 21300000, guid: 87d530f84d2659d0a684b59ed9c404ad, type: 3}
+      - {fileID: 21300000, guid: c030f411027f51b08e62f64263a0ba31, type: 3}
+      - {fileID: 21300000, guid: 6608b2a815bd56cc8b26bdcc35a5a8ab, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 7cf29a2dd8d75880a1604a76e0dd8288, type: 3}
+      - {fileID: 21300000, guid: c2cfb99d9aa653aa8f75bf2d4f60c96c, type: 3}
+      - {fileID: 21300000, guid: 80736df1dade576e83bffd28da838e62, type: 3}
+      - {fileID: 21300000, guid: 54a96ac4c76d544e90abb7ef71233c74, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: MossGolem
+    displayName: Moss Golem
+    zone: 1
+    size: 1.6
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 03b688698b6c5a66852789be429e9278, type: 3}
+      - {fileID: 21300000, guid: a9fdaee98a7358c3b7c0893b1ff77328, type: 3}
+      - {fileID: 21300000, guid: 9b518928ffed59e48b11b59ac9eb9136, type: 3}
+      - {fileID: 21300000, guid: f89f36a49e6b5eb6b769486d42ac8330, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 1657942baef25a2b8f122835495a9488, type: 3}
+      - {fileID: 21300000, guid: fa01312f014b5c619f6d774d07eda6d0, type: 3}
+      - {fileID: 21300000, guid: 5e89aaf932895889849cd85d617b51a0, type: 3}
+      - {fileID: 21300000, guid: 93c3c5a1e70b506e8eede7b8fdea7cd1, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 22da9200e0035f669068e0b90d89e85d, type: 3}
+      - {fileID: 21300000, guid: adb4d2b430d15e02a23546ee64c59086, type: 3}
+      - {fileID: 21300000, guid: eebbafb18903542fb620aa708613ba92, type: 3}
+      - {fileID: 21300000, guid: bea9a65ae4c25cfabd7da850c9cb8df7, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 091cf992e4705d26bb0a8ed9626ffa21, type: 3}
+      - {fileID: 21300000, guid: 87a79de7ff1659648dcbd9c6abeca9c8, type: 3}
+      - {fileID: 21300000, guid: 41f5e7699acf5dc0ab2fcdc9cea0a78a, type: 3}
+      - {fileID: 21300000, guid: 20b034c95e6055c48ebf73025b4e1285, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 38ddbd88f2265f87896cc0095138c264, type: 3}
+      - {fileID: 21300000, guid: d28139b2645c5636a997fcdf6884a017, type: 3}
+      - {fileID: 21300000, guid: fb6a846e1f975bf6aa90d772ae087786, type: 3}
+      - {fileID: 21300000, guid: 1b5908cf1c7c572a87c847d9575d561c, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: RootGuardian
+    displayName: Root Guardian
+    zone: 1
+    size: 2.363
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: a9936454463c54db8ee2930214bb542a, type: 3}
+      - {fileID: 21300000, guid: 29f27ed974835af8a6c77dc605d6d923, type: 3}
+      - {fileID: 21300000, guid: 48fd86bbe81059d0a289b15f79f15c48, type: 3}
+      - {fileID: 21300000, guid: 26febecb930f59fa95a3b051e25b98f6, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 5be820beb85b5bc780eb35ee04e2d42b, type: 3}
+      - {fileID: 21300000, guid: 3d5bb31556f854a89aae5765d760089e, type: 3}
+      - {fileID: 21300000, guid: 9ebc00647a335b95b2505c185012cd66, type: 3}
+      - {fileID: 21300000, guid: 68740ee2f42958c295d3a9584d6c1436, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: a9dfaf48ad375385a057cd0f6153d1b0, type: 3}
+      - {fileID: 21300000, guid: d82a68f35afb590d827c80b5c098b90a, type: 3}
+      - {fileID: 21300000, guid: 7e2978379d1459b88154a291dcd3a150, type: 3}
+      - {fileID: 21300000, guid: 8182e30d6225503f8f0a7c5bc4466058, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: cf038575fd14595495c36a74875ed34e, type: 3}
+      - {fileID: 21300000, guid: a726a2904f105e0094f4b009d0f23344, type: 3}
+      - {fileID: 21300000, guid: 71a869648e16567baa9618ded7b4f905, type: 3}
+      - {fileID: 21300000, guid: da29851aa99658e4b50b60acee665afe, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 2dd0db8166a05ee7ac4f2cdc17b8ca0f, type: 3}
+      - {fileID: 21300000, guid: cc6cd25cb28c55d5953e3ebd0e8e597b, type: 3}
+      - {fileID: 21300000, guid: c9f70f1ba88f530da58c143321dfd35b, type: 3}
+      - {fileID: 21300000, guid: f154129d2c635807bfc414bad20a64d9, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: CrystalGolem
+    displayName: Crystal Golem
+    zone: 2
+    size: 2.327
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: e3f325eb6220526db5df7e7830928a2e, type: 3}
+      - {fileID: 21300000, guid: 85b4e810a1005f34884ed5cdb5799f08, type: 3}
+      - {fileID: 21300000, guid: e9c20ceb3d795b21b271a76208e2a710, type: 3}
+      - {fileID: 21300000, guid: 1698c68ff4bb5d48a635d23da6875236, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: a6b8daa929675c39b9094f5953268d7b, type: 3}
+      - {fileID: 21300000, guid: e79592f87fe8503592e1935122fe0d4c, type: 3}
+      - {fileID: 21300000, guid: 0aa47126422d554398f3ed6d1fe21f04, type: 3}
+      - {fileID: 21300000, guid: 144cebb9758053d48312ce05b9495020, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 878ddc15d03e51c4b560610b1c96ca58, type: 3}
+      - {fileID: 21300000, guid: 78a6a473f3815658b35c7e132e8ef51a, type: 3}
+      - {fileID: 21300000, guid: b3418a48cff55b24af1615cdce4448dd, type: 3}
+      - {fileID: 21300000, guid: 2243d2b2794b54a0b0ca35712020dc31, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 98d63eb649bf5ab590904d3452bb41b6, type: 3}
+      - {fileID: 21300000, guid: adc52ff7bcf85ce2ad525cd71bf6afc3, type: 3}
+      - {fileID: 21300000, guid: 11190471dc1757d7a11aa7abcc1d8f9c, type: 3}
+      - {fileID: 21300000, guid: ac9d1d20d87f5ef9a8a786827d38252e, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 672063e7d58e53ea970444a977547d32, type: 3}
+      - {fileID: 21300000, guid: a20603b0153850c29a5eeb29808b3059, type: 3}
+      - {fileID: 21300000, guid: 266a0fa0323c5910a98b98a9a3202610, type: 3}
+      - {fileID: 21300000, guid: 939d2ed887ff5d3bbf89baef1c18b835, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65
+  - id: ForgeAutomaton
+    displayName: Forge Automaton
+    zone: 2
+    size: 2.603
+    clips:
+    - name: Idle
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: b75c46785b185dc7a4d95a2978dffcab, type: 3}
+      - {fileID: 21300000, guid: 4bd3fc3fe83d5247ac15c744f400e9b9, type: 3}
+      - {fileID: 21300000, guid: 8ec70b0c2b66535d8e23b16d08cd81e9, type: 3}
+      - {fileID: 21300000, guid: c8a9c1a940965918b38c1482e47dac78, type: 3}
+      durations:
+      - 0.22
+      - 0.18
+      - 0.22
+      - 0.18
+    - name: Move
+      loop: 1
+      frames:
+      - {fileID: 21300000, guid: 6654d5a9342c5173a60ac1e269559770, type: 3}
+      - {fileID: 21300000, guid: 802ad8fd3c62525e96a58cf97d5064a0, type: 3}
+      - {fileID: 21300000, guid: 5beaf57c1f285883b1c0f677e5c0d6d5, type: 3}
+      - {fileID: 21300000, guid: d1a3a9fede7854fe8c83a8f100b0f902, type: 3}
+      durations:
+      - 0.16
+      - 0.12
+      - 0.16
+      - 0.12
+    - name: Attack
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: ad2521a0ef4358968d28081600c4ea08, type: 3}
+      - {fileID: 21300000, guid: f4b34daa62d45e43ab491109e83a4ed9, type: 3}
+      - {fileID: 21300000, guid: f5af52c65aa053e389ee95eaf5b9f3bf, type: 3}
+      - {fileID: 21300000, guid: 1f75c1275c2d5d21b56e2f154a3e6809, type: 3}
+      durations:
+      - 0.18
+      - 0.16
+      - 0.1
+      - 0.24
+    - name: Hurt
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: f345682b114e574fb4673757e3eb46fa, type: 3}
+      - {fileID: 21300000, guid: ab8564fa4c8a59298793246689e3e3a3, type: 3}
+      - {fileID: 21300000, guid: 0d54fed5e3be5f6b80a87aeaad84b031, type: 3}
+      - {fileID: 21300000, guid: b4b234686f4358cf806d49d313496382, type: 3}
+      durations:
+      - 0.1
+      - 0.14
+      - 0.12
+      - 0.14
+    - name: Death
+      loop: 0
+      frames:
+      - {fileID: 21300000, guid: 5f22d18249cd5dc589969bf1931c11e1, type: 3}
+      - {fileID: 21300000, guid: 3da533bc15f259a3995d89b982833a01, type: 3}
+      - {fileID: 21300000, guid: ffdf0fa82d8f5683adfab85eafdb77ef, type: 3}
+      - {fileID: 21300000, guid: 55d24b144cea5679b31a46b73496e0cb, type: 3}
+      durations:
+      - 0.14
+      - 0.18
+      - 0.22
+      - 0.65

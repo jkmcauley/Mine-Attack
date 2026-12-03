@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 456dd0abf6515794a8fbe8aacd7eec97
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 410974
+  packageName: Pixel Floating Dust Particles URP
+  packageVersion: 1.0
+  assetPath: Assets/PixelFloatingDustParticlesVFXEffects/Materials/PixelDust_Ray_MAt.mat
+  uploadId: 1004422
